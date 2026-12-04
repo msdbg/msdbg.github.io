@@ -935,8 +935,9 @@ this.ipAddress = 'UNKNOWN';
   
       this.printLine('');
       this.printLine('Contact:', 'success');
-      this.printLine(' Email: contact@offensive32.com', '');
+      this.printLine(' Email: msdbg@tuta.io', '');
       this.printLine(' Website: <a href="https://offensive32.com" target="_blank" rel="noopener noreferrer">offensive32.com</a>', '');
+	  this.printLine(' Twitter/X: <a href="https://x.com/0xmsdbg" target="_blank" rel="noopener noreferrer">x.com/0xmsdbg</a>', '');
 	}
 
     handlePwd() {
