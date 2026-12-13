@@ -1,6 +1,25 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700&display=swap');
 
+/* Typed CSS Custom Properties for silky 60fps cross-theme color & gradient interpolation */
+@property --bg-primary { syntax: '<color>'; inherits: true; initial-value: #0a0a0a; }
+@property --bg-secondary { syntax: '<color>'; inherits: true; initial-value: #0d1117; }
+@property --bg-terminal { syntax: '<color>'; inherits: true; initial-value: #0c0c0c; }
+@property --neon-cyan { syntax: '<color>'; inherits: true; initial-value: #00fff9; }
+@property --neon-magenta { syntax: '<color>'; inherits: true; initial-value: #ff00ff; }
+@property --neon-green { syntax: '<color>'; inherits: true; initial-value: #00ff41; }
+@property --neon-yellow { syntax: '<color>'; inherits: true; initial-value: #f0ff00; }
+@property --text-primary { syntax: '<color>'; inherits: true; initial-value: #e0e0e0; }
+@property --text-dim { syntax: '<color>'; inherits: true; initial-value: #666666; }
+@property --border-color { syntax: '<color>'; inherits: true; initial-value: #1a1a1a; }
+@property --surface-rgba { syntax: '<color>'; inherits: true; initial-value: rgba(12, 12, 12, 0.96); }
+@property --fab-rgba { syntax: '<color>'; inherits: true; initial-value: rgba(12, 12, 12, 0.94); }
+@property --code-btn-rgba { syntax: '<color>'; inherits: true; initial-value: rgba(10, 10, 10, 0.9); }
+@property --modal-backdrop { syntax: '<color>'; inherits: true; initial-value: rgba(0, 0, 0, 0.92); }
+@property --shadow-color { syntax: '<color>'; inherits: true; initial-value: rgba(0, 0, 0, 0.85); }
+@property --track-bg { syntax: '<color>'; inherits: true; initial-value: rgba(255, 255, 255, 0.06); }
+@property --scanline-opacity { syntax: '<number>'; inherits: true; initial-value: 1; }
+
 :root {
   --bg-primary: #0a0a0a;
   --bg-secondary: #0d1117;
@@ -10,8 +29,19 @@
   --neon-green: #00ff41;
   --neon-yellow: #f0ff00;
   --text-primary: #e0e0e0;
-  --text-dim: #4a4a4a;
+  --text-dim: #666666;
   --border-color: #1a1a1a;
+  --accent-rgb: 0, 255, 249;
+  --ok-rgb: 0, 255, 65;
+  --pin-rgb: 240, 255, 0;
+  --surface-rgba: rgba(12, 12, 12, 0.96);
+  --fab-rgba: rgba(12, 12, 12, 0.94);
+  --code-btn-rgba: rgba(10, 10, 10, 0.9);
+  --modal-backdrop: rgba(0, 0, 0, 0.92);
+  --shadow-color: rgba(0, 0, 0, 0.85);
+  --track-bg: rgba(255, 255, 255, 0.06);
+  --scanline-opacity: 1;
+  --noise-opacity: 0.03;
   --glow-cyan: 0 0 10px #00fff9, 0 0 20px #00fff9, 0 0 40px #00fff9;
   --glow-green: 0 0 10px #00ff41, 0 0 20px #00ff41;
   --safe-area-inset-top: env(safe-area-inset-top, 0px);
@@ -58,7 +88,7 @@ body {
   );
   pointer-events: none;
   z-index: 1000;
-  
+  opacity: var(--scanline-opacity);
 }
 
 
@@ -86,7 +116,7 @@ body {
   padding: 3rem 1rem 2rem;
   padding-top: calc(3rem + var(--safe-area-inset-top));
   border-bottom: 1px solid var(--border-color);
-  background: linear-gradient(180deg, rgba(0,255,249,0.02) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(var(--accent-rgb), 0.04) 0%, transparent 100%);
 }
 
 .glitch {
@@ -196,7 +226,7 @@ body {
 
 .post-card:hover {
     border-left-color: var(--neon-magenta);
-    background: rgba(0, 255, 249, 0.03);
+    background: rgba(var(--accent-rgb), 0.05);
 }
 
 .post-card:hover::before {
@@ -320,7 +350,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.95);
+  background: var(--modal-backdrop);
   z-index: 2000;
   overflow-y: auto;
   padding: 1rem;
@@ -1192,7 +1222,7 @@ cursor: none !important;
   border-left: 8px solid transparent;
   border-right: 8px solid transparent;
   border-bottom: 24px solid transparent;
-  border-bottom-color: rgba(0, 255, 249, 0.3);
+  border-bottom-color: rgba(var(--accent-rgb), 0.3);
   
   transform: rotate(-45deg);
   transform-origin: 0 0;
@@ -1470,7 +1500,7 @@ scroll-behavior: auto !important;
     border: 1px solid var(--neon-cyan);
     padding: 0.75rem;
     margin: 0.5rem 0;
-    background: rgba(0, 255, 249, 0.05);
+    background: rgba(var(--accent-rgb), 0.05);
 }
 
 .system-info .info-row {
@@ -1497,7 +1527,7 @@ scroll-behavior: auto !important;
 width: 100%;
 height: 80px;
 border: 1px solid var(--neon-green);
-background: rgba(0, 255, 65, 0.03);
+background: rgba(var(--ok-rgb), 0.04);
 display: block;
 margin: 0.25rem 0;
 }
@@ -1530,7 +1560,7 @@ margin: 0.25rem 0;
  max-height: 95vh;
  object-fit: contain;
  border: 1px solid var(--neon-cyan);
- box-shadow: 0 0 20px var(--neon-cyan), 0 0 40px rgba(0, 255, 249, 0.3);
+ box-shadow: 0 0 20px var(--neon-cyan), 0 0 40px rgba(var(--accent-rgb), 0.3);
  transform: scale(0.9);
  opacity: 0;
  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
@@ -1595,7 +1625,9 @@ margin: 0.25rem 0;
 }
 
 @media print {
- .scanline, .noise, .cursor-triangle, .cursor-trail, .footer, .terminal-header {
+ .scanline, .noise, .cursor-triangle, .cursor-trail, .footer, .terminal-header,
+ .reader-topbar, .reader-fab-cluster, .reader-toc-drawer, .reader-drawer-backdrop,
+ .reader-resume-banner, .reader-share-footer, .reader-toast, .code-copy-btn, .heading-anchor {
  display: none !important;
  }
 
@@ -1642,4 +1674,1220 @@ border-color: #ccc;
 .post-article code {
 color: #333;
 }
+}
+
+/* =========================================================
+   Offensive32 Reader Suite (TOC, Bookmarks, Share, Display)
+   ========================================================= */
+
+.modal-content {
+  max-width: 880px;
+}
+
+.reader-hidden-close {
+  display: none !important;
+}
+
+/* Homepage card saved/resume badge */
+.reading-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  color: var(--neon-cyan);
+  border: 1px solid var(--neon-cyan);
+  background: rgba(var(--accent-rgb), 0.08);
+  padding: 0.1rem 0.45rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  letter-spacing: 0.04em;
+}
+
+.reading-badge-pin {
+  color: var(--neon-yellow);
+  border-color: var(--neon-yellow);
+  background: rgba(var(--pin-rgb), 0.08);
+}
+
+/* Sticky Reader Topbar */
+.reader-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 2050;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 1rem;
+  background: var(--surface-rgba);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.reader-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.reader-topbar-percent {
+  font-size: 0.75rem;
+  color: var(--neon-green);
+  border: 1px solid rgba(var(--ok-rgb), 0.45);
+  padding: 0.1rem 0.4rem;
+  flex-shrink: 0;
+}
+
+.reader-topbar-chapter {
+  font-size: 0.78rem;
+  color: var(--text-primary);
+  opacity: 0.85;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.reader-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.reader-btn {
+  background: transparent;
+  border: 1px solid rgba(var(--accent-rgb), 0.45);
+  color: var(--neon-cyan);
+  padding: 0.25rem 0.55rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.76rem;
+  line-height: 1.1;
+  min-height: 26px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.reader-btn:hover {
+  background: var(--neon-cyan);
+  color: var(--bg-primary);
+}
+
+.reader-btn.active-pin {
+  border-color: var(--neon-yellow);
+  color: var(--neon-yellow);
+}
+
+.reader-btn.active-pin:hover {
+  background: var(--neon-yellow);
+  color: var(--bg-primary);
+}
+
+.reader-btn-close {
+  border-color: var(--neon-magenta);
+  color: var(--neon-magenta);
+}
+
+.reader-btn-close:hover {
+  background: var(--neon-magenta);
+  color: var(--bg-primary);
+}
+
+/* Neon Reading Progress Bar */
+.reader-progress-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--track-bg);
+  overflow: hidden;
+}
+
+.reader-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta));
+  box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.65);
+  transition: width 0.08s linear;
+}
+
+/* Popovers (Share & Font) */
+.reader-popover {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 1rem;
+  width: 248px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--neon-cyan);
+  box-shadow: 0 8px 28px var(--shadow-color), 0 0 12px rgba(var(--accent-rgb), 0.2);
+  padding: 0.65rem;
+  z-index: 2150;
+}
+
+.reader-popover.open {
+  display: block;
+}
+
+.reader-popover-title {
+  font-size: 0.72rem;
+  color: var(--neon-green);
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-color);
+  letter-spacing: 0.05em;
+}
+
+.reader-popover-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem;
+  padding: 0.4rem 0.5rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.reader-popover-item:hover {
+  background: rgba(var(--accent-rgb), 0.1);
+  color: var(--neon-cyan);
+  border-color: rgba(var(--accent-rgb), 0.35);
+}
+
+.reader-font-row,
+.reader-size-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-top: 0.45rem;
+}
+
+.reader-size-val {
+  font-size: 0.8rem;
+  color: var(--neon-cyan);
+}
+
+/* Shared Chip Button */
+.reader-chip {
+  background: transparent;
+  border: 1px solid rgba(var(--accent-rgb), 0.45);
+  color: var(--neon-cyan);
+  padding: 0.28rem 0.55rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.74rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.reader-chip:hover,
+.reader-chip.active {
+  background: var(--neon-cyan);
+  color: var(--bg-primary);
+}
+
+.reader-chip-primary {
+  border-color: var(--neon-green);
+  color: var(--neon-green);
+}
+
+.reader-chip-primary:hover {
+  background: var(--neon-green);
+  color: var(--bg-primary);
+}
+
+/* Resume / Bookmark Banner */
+.reader-resume-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  background: rgba(var(--accent-rgb), 0.05);
+  border: 1px solid var(--neon-cyan);
+  border-left: 3px solid var(--neon-yellow);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.reader-resume-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.reader-resume-tag {
+  font-size: 0.74rem;
+  color: var(--neon-yellow);
+  letter-spacing: 0.04em;
+}
+
+.reader-resume-section {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.reader-resume-actions {
+  display: flex;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+/* Floating Action Cluster (Bottom-Right) */
+.reader-fab-cluster {
+  position: fixed;
+  right: max(1.25rem, var(--safe-area-inset-right));
+  bottom: calc(1.25rem + var(--safe-area-inset-bottom));
+  z-index: 2120;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.reader-fab {
+  background: var(--fab-rgba);
+  border: 1px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.82rem;
+  padding: 0.55rem 0.85rem;
+  cursor: pointer;
+  box-shadow: 0 4px 18px var(--shadow-color), 0 0 10px rgba(var(--accent-rgb), 0.2);
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease, opacity 0.2s ease;
+}
+
+.reader-fab:hover {
+  background: var(--neon-cyan);
+  color: var(--bg-primary);
+  transform: translateY(-1px);
+}
+
+.reader-fab-pin {
+  min-width: 42px;
+  text-align: center;
+  padding: 0.5rem 0.65rem;
+}
+
+.reader-fab-pin.active-pin {
+  border-color: var(--neon-yellow);
+  color: var(--neon-yellow);
+  box-shadow: 0 4px 18px var(--shadow-color), 0 0 10px rgba(var(--pin-rgb), 0.25);
+}
+
+.reader-fab-pin.active-pin:hover {
+  background: var(--neon-yellow);
+  color: var(--bg-primary);
+}
+
+.reader-fab-top {
+  min-width: 42px;
+  text-align: center;
+  padding: 0.45rem 0.65rem;
+  opacity: 0;
+  pointer-events: none;
+  border-color: var(--neon-magenta);
+  color: var(--neon-magenta);
+}
+
+.reader-fab-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.reader-fab-top:hover {
+  background: var(--neon-magenta);
+  color: var(--bg-primary);
+}
+
+/* Slide-Out TOC Drawer */
+.reader-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 2140;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.reader-drawer-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.reader-toc-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(360px, 90vw);
+  background: var(--bg-terminal);
+  border-left: 1px solid var(--neon-cyan);
+  box-shadow: -8px 0 32px var(--shadow-color);
+  z-index: 2160;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reader-toc-drawer.open {
+  transform: translateX(0);
+}
+
+.reader-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+}
+
+.reader-drawer-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  color: var(--neon-cyan);
+  letter-spacing: 0.06em;
+}
+
+.reader-drawer-meta {
+  font-size: 0.72rem;
+  color: var(--neon-green);
+  margin-top: 0.25rem;
+}
+
+.reader-drawer-pin-card {
+  margin: 0.75rem 1rem 0;
+  padding: 0.65rem 0.75rem;
+  background: rgba(var(--pin-rgb), 0.06);
+  border: 1px solid rgba(var(--pin-rgb), 0.5);
+}
+
+.reader-drawer-pin-label {
+  font-size: 0.7rem;
+  color: var(--neon-yellow);
+  margin-bottom: 0.2rem;
+}
+
+.reader-drawer-pin-text {
+  font-size: 0.78rem;
+  color: var(--text-primary);
+  margin-bottom: 0.45rem;
+}
+
+.reader-drawer-pin-btns {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.reader-toc-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.75rem 0.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.reader-toc-item {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-left: 2px solid transparent;
+  color: var(--text-primary);
+  opacity: 0.78;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  padding: 0.42rem 0.6rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.reader-toc-item.level-1 {
+  font-weight: 700;
+  color: var(--text-primary);
+  opacity: 0.92;
+  margin-top: 0.25rem;
+}
+
+.reader-toc-item.level-2 {
+  padding-left: 1.25rem;
+  font-size: 0.76rem;
+}
+
+.reader-toc-item.level-3 {
+  padding-left: 2rem;
+  font-size: 0.72rem;
+  opacity: 0.65;
+}
+
+.reader-toc-item:hover {
+  background: rgba(var(--accent-rgb), 0.08);
+  color: var(--neon-cyan);
+  opacity: 1;
+}
+
+.reader-toc-item.active {
+  border-left-color: var(--neon-cyan);
+  background: rgba(var(--accent-rgb), 0.14);
+  color: var(--neon-cyan);
+  opacity: 1;
+}
+
+/* Heading Anchor Copy Button */
+.heading-anchor {
+  background: transparent;
+  border: none;
+  color: var(--neon-cyan);
+  opacity: 0.25;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.85em;
+  margin-left: 0.45rem;
+  padding: 0 0.2rem;
+  cursor: pointer;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.post-body h1:hover .heading-anchor,
+.post-body h2:hover .heading-anchor,
+.post-body h3:hover .heading-anchor,
+.heading-anchor:focus-visible {
+  opacity: 1;
+  color: var(--neon-magenta);
+}
+
+/* Code Block Copy Wrapper */
+.code-block-wrap {
+  position: relative;
+  margin: 1rem 0;
+}
+
+.code-block-wrap pre {
+  margin: 0;
+  padding-top: 2.1rem;
+}
+
+.code-copy-btn {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.45rem;
+  background: var(--code-btn-rgba);
+  border: 1px solid rgba(var(--ok-rgb), 0.5);
+  color: var(--neon-green);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  padding: 0.15rem 0.45rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.code-copy-btn:hover,
+.code-copy-btn.copied {
+  background: var(--neon-green);
+  color: var(--bg-primary);
+}
+
+/* End-of-Post Share Bar */
+.reader-share-footer {
+  margin-top: 2.5rem;
+  padding: 1.1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--neon-magenta);
+}
+
+.reader-share-footer-label {
+  font-size: 0.76rem;
+  color: var(--neon-magenta);
+  margin-bottom: 0.7rem;
+  letter-spacing: 0.05em;
+}
+
+.reader-share-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Clean Reading Font & Dynamic Scale */
+.post-article {
+  --reader-scale: 100%;
+}
+
+.post-article .post-body {
+  font-size: var(--reader-scale);
+}
+
+.post-article.reader-font-sans .post-body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.post-article.reader-font-sans .post-body p,
+.post-article.reader-font-sans .post-body li,
+.post-article.reader-font-sans .post-body blockquote {
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+.post-article.reader-font-sans .post-body code,
+.post-article.reader-font-sans .post-body pre {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* Toast Notification */
+.reader-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1.5rem + var(--safe-area-inset-bottom));
+  transform: translate(-50%, 16px);
+  background: var(--bg-secondary);
+  border: 1px solid var(--neon-green);
+  color: var(--neon-green);
+  padding: 0.5rem 1rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  box-shadow: 0 6px 24px var(--shadow-color), 0 0 12px rgba(var(--ok-rgb), 0.25);
+  z-index: 2500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.reader-toast.visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 768px) {
+  .reader-topbar {
+    padding: 0.45rem 0.6rem;
+    gap: 0.4rem;
+  }
+
+  .reader-topbar-chapter {
+    display: none;
+  }
+
+  .reader-btn {
+    padding: 0.28rem 0.45rem;
+    font-size: 0.72rem;
+  }
+
+  .reader-fab-cluster {
+    right: 0.75rem;
+    bottom: calc(0.85rem + var(--safe-area-inset-bottom));
+  }
+
+  .reader-fab {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.75rem;
+  }
+
+  .reader-popover {
+    right: 0.5rem;
+    width: min(248px, calc(100vw - 1.5rem));
+  }
+}
+
+/* ============================================================================
+   MULTI-THEME ENGINE (6 Curated Security Research Themes)
+   ============================================================================ */
+
+/* 1. REDLINE_OPS — Tactical Threat-Intel / Red Team Crimson */
+html[data-theme="redline"] {
+  --bg-primary: #09090b;
+  --bg-secondary: #121217;
+  --bg-terminal: #0d0d12;
+  --neon-cyan: #ff2a55;
+  --neon-magenta: #ff6b35;
+  --neon-green: #2ee6a6;
+  --neon-yellow: #ffb000;
+  --text-primary: #e6e8ec;
+  --text-dim: #73778c;
+  --border-color: #24242f;
+  --accent-rgb: 255, 42, 85;
+  --ok-rgb: 46, 230, 166;
+  --pin-rgb: 255, 176, 0;
+  --surface-rgba: rgba(13, 13, 18, 0.96);
+  --fab-rgba: rgba(13, 13, 18, 0.94);
+  --code-btn-rgba: rgba(12, 12, 16, 0.92);
+  --glow-cyan: 0 0 10px rgba(255, 42, 85, 0.5);
+  --glow-green: 0 0 8px rgba(46, 230, 166, 0.4);
+  --scanline-opacity: 0.25;
+}
+
+html[data-theme="redline"] .glitch {
+  text-shadow: 0 0 12px rgba(255, 42, 85, 0.55);
+  animation: none;
+}
+
+html[data-theme="redline"] .glitch::before,
+html[data-theme="redline"] .glitch::after {
+  opacity: 0.45;
+}
+
+html[data-theme="redline"] .prompt {
+  text-shadow: 0 0 8px rgba(46, 230, 166, 0.45);
+}
+
+/* 2. AMBER_PHRACK — Cold War SIGINT / Retro Amber CRT */
+html[data-theme="amber"] {
+  --bg-primary: #0c0906;
+  --bg-secondary: #16110b;
+  --bg-terminal: #110d08;
+  --neon-cyan: #ffb000;
+  --neon-magenta: #ff6a00;
+  --neon-green: #ffd24d;
+  --neon-yellow: #ffe680;
+  --text-primary: #f0dfc4;
+  --text-dim: #8a7356;
+  --border-color: #2b2116;
+  --accent-rgb: 255, 176, 0;
+  --ok-rgb: 255, 210, 77;
+  --pin-rgb: 255, 230, 128;
+  --surface-rgba: rgba(17, 13, 8, 0.96);
+  --fab-rgba: rgba(17, 13, 8, 0.94);
+  --code-btn-rgba: rgba(15, 11, 7, 0.92);
+  --glow-cyan: 0 0 10px rgba(255, 176, 0, 0.55), 0 0 24px rgba(255, 176, 0, 0.25);
+  --glow-green: 0 0 8px rgba(255, 210, 77, 0.45);
+  --scanline-opacity: 0.85;
+}
+
+html[data-theme="amber"] .glitch {
+  text-shadow: 0 0 10px rgba(255, 176, 0, 0.65), 0 0 24px rgba(255, 106, 0, 0.3);
+}
+
+html[data-theme="amber"] .prompt {
+  text-shadow: 0 0 8px rgba(255, 210, 77, 0.5);
+}
+
+/* 3. DISASM_SLATE — Reverse Engineer's Lab (IDA / Binary Ninja / Project Zero) */
+html[data-theme="disasm"] {
+  --bg-primary: #0d1117;
+  --bg-secondary: #161b22;
+  --bg-terminal: #11161d;
+  --neon-cyan: #58a6ff;
+  --neon-magenta: #f778ba;
+  --neon-green: #3fb950;
+  --neon-yellow: #d29922;
+  --text-primary: #c9d1d9;
+  --text-dim: #768390;
+  --border-color: #30363d;
+  --accent-rgb: 88, 166, 255;
+  --ok-rgb: 63, 185, 80;
+  --pin-rgb: 210, 153, 34;
+  --surface-rgba: rgba(17, 22, 29, 0.96);
+  --fab-rgba: rgba(22, 27, 34, 0.95);
+  --code-btn-rgba: rgba(13, 17, 23, 0.92);
+  --modal-backdrop: rgba(1, 4, 9, 0.82);
+  --glow-cyan: none;
+  --glow-green: none;
+  --scanline-opacity: 0;
+}
+
+html[data-theme="disasm"] .noise {
+  opacity: 0;
+}
+
+html[data-theme="disasm"] .glitch {
+  text-shadow: none;
+  animation: none;
+  letter-spacing: 0.14em;
+}
+
+html[data-theme="disasm"] .glitch::before,
+html[data-theme="disasm"] .glitch::after {
+  opacity: 0;
+  animation: none;
+}
+
+html[data-theme="disasm"] .prompt,
+html[data-theme="disasm"] .reader-progress-fill {
+  text-shadow: none;
+  box-shadow: none;
+}
+
+/* 4. KERNEL_GREEN — Austere Phosphor Debugger (gdb / r2) */
+html[data-theme="green"] {
+  --bg-primary: #050a06;
+  --bg-secondary: #0a140c;
+  --bg-terminal: #08100a;
+  --neon-cyan: #00e65c;
+  --neon-magenta: #8aff80;
+  --neon-green: #39ff7a;
+  --neon-yellow: #c8ff4d;
+  --text-primary: #cde3d3;
+  --text-dim: #557a5f;
+  --border-color: #16301d;
+  --accent-rgb: 0, 230, 92;
+  --ok-rgb: 57, 255, 122;
+  --pin-rgb: 200, 255, 77;
+  --surface-rgba: rgba(8, 16, 10, 0.96);
+  --fab-rgba: rgba(8, 16, 10, 0.94);
+  --code-btn-rgba: rgba(5, 10, 6, 0.92);
+  --glow-cyan: 0 0 8px rgba(0, 230, 92, 0.45);
+  --glow-green: 0 0 8px rgba(57, 255, 122, 0.45);
+  --scanline-opacity: 0.55;
+}
+
+html[data-theme="green"] .glitch {
+  text-shadow: 0 0 10px rgba(0, 230, 92, 0.55);
+}
+
+html[data-theme="green"] .prompt {
+  text-shadow: 0 0 8px rgba(57, 255, 122, 0.45);
+}
+
+/* 5. DECLASSIFIED_DOSSIER — Archival Intelligence Paper (Light Mode) */
+html[data-theme="dossier"] {
+  --bg-primary: #f4f1ea;
+  --bg-secondary: #eae5da;
+  --bg-terminal: #fbf9f4;
+  --neon-cyan: #b91c1c;
+  --neon-magenta: #7f1d1d;
+  --neon-green: #1d4ed8;
+  --neon-yellow: #9a5b04;
+  --text-primary: #1a1917;
+  --text-dim: #615c53;
+  --border-color: #cfc8b8;
+  --accent-rgb: 185, 28, 28;
+  --ok-rgb: 29, 78, 216;
+  --pin-rgb: 154, 91, 4;
+  --surface-rgba: rgba(251, 249, 244, 0.97);
+  --fab-rgba: rgba(251, 249, 244, 0.96);
+  --code-btn-rgba: rgba(251, 249, 244, 0.94);
+  --modal-backdrop: rgba(28, 25, 20, 0.62);
+  --shadow-color: rgba(20, 18, 14, 0.2);
+  --track-bg: rgba(26, 25, 23, 0.08);
+  --glow-cyan: none;
+  --glow-green: none;
+  --scanline-opacity: 0;
+}
+
+html[data-theme="dossier"] .noise {
+  opacity: 0;
+}
+
+html[data-theme="dossier"] .glitch {
+  text-shadow: none;
+  animation: none;
+  letter-spacing: 0.14em;
+}
+
+html[data-theme="dossier"] .glitch::before,
+html[data-theme="dossier"] .glitch::after {
+  opacity: 0;
+  animation: none;
+}
+
+html[data-theme="dossier"] .prompt,
+html[data-theme="dossier"] .reader-progress-fill,
+html[data-theme="dossier"] .post-article h1,
+html[data-theme="dossier"] .post-article h2 {
+  text-shadow: none;
+  box-shadow: none;
+}
+
+html[data-theme="dossier"] .post-article pre,
+html[data-theme="dossier"] .post-article code {
+  background: #ede8dc;
+  border-color: #cfc8b8;
+}
+
+html[data-theme="dossier"] .post-article pre code {
+  background: transparent;
+}
+
+html[data-theme="dossier"] .post-excerpt {
+  opacity: 0.85;
+}
+
+/* 6. NEON_INVERT — Photo-Negative Inverted NEON_CYAN */
+html[data-theme="invert"] {
+  --bg-primary: #f5f6f8;
+  --bg-secondary: #e9ecf1;
+  --bg-terminal: #ffffff;
+  --neon-cyan: #e6002e;
+  --neon-magenta: #009429;
+  --neon-green: #c40095;
+  --neon-yellow: #1a00e6;
+  --text-primary: #141414;
+  --text-dim: #5e6470;
+  --border-color: #cfd5df;
+  --accent-rgb: 230, 0, 46;
+  --ok-rgb: 196, 0, 149;
+  --pin-rgb: 26, 0, 230;
+  --surface-rgba: rgba(255, 255, 255, 0.96);
+  --fab-rgba: rgba(255, 255, 255, 0.95);
+  --code-btn-rgba: rgba(255, 255, 255, 0.94);
+  --modal-backdrop: rgba(20, 22, 28, 0.58);
+  --shadow-color: rgba(16, 18, 24, 0.18);
+  --track-bg: rgba(20, 20, 20, 0.08);
+  --glow-cyan: 0 0 8px rgba(230, 0, 46, 0.35), 0 0 18px rgba(230, 0, 46, 0.18);
+  --glow-green: 0 0 8px rgba(196, 0, 149, 0.35);
+  --scanline-opacity: 0.22;
+}
+
+html[data-theme="invert"] .noise {
+  opacity: 0.015;
+}
+
+html[data-theme="invert"] .glitch {
+  text-shadow: 0 0 8px rgba(230, 0, 46, 0.45), 0 0 18px rgba(0, 148, 41, 0.2);
+}
+
+html[data-theme="invert"] .prompt {
+  text-shadow: 0 0 6px rgba(196, 0, 149, 0.35);
+}
+
+html[data-theme="invert"] .post-article pre,
+html[data-theme="invert"] .post-article code {
+  background: #eef1f6;
+  border-color: #cfd5df;
+}
+
+html[data-theme="invert"] .post-article pre code {
+  background: transparent;
+}
+
+html[data-theme="invert"] .post-excerpt {
+  opacity: 0.85;
+}
+
+/* 7. DOOM_ETERNAL — Argent Hellfire, Hellblood Crimson & Praetor HUD Green */
+html[data-theme="doom"] {
+  --bg-primary: #0b0605;
+  --bg-secondary: #170c09;
+  --bg-terminal: #120806;
+  --neon-cyan: #ff5500;
+  --neon-magenta: #ef2b2b;
+  --neon-green: #5cff1a;
+  --neon-yellow: #ffcc00;
+  --text-primary: #f2e4d4;
+  --text-dim: #966c55;
+  --border-color: #3d180c;
+  --accent-rgb: 255, 85, 0;
+  --ok-rgb: 92, 255, 26;
+  --pin-rgb: 255, 204, 0;
+  --surface-rgba: rgba(18, 8, 6, 0.96);
+  --fab-rgba: rgba(20, 9, 6, 0.95);
+  --code-btn-rgba: rgba(15, 7, 5, 0.94);
+  --modal-backdrop: rgba(8, 2, 1, 0.92);
+  --shadow-color: rgba(0, 0, 0, 0.9);
+  --glow-cyan: 0 0 12px rgba(255, 85, 0, 0.75), 0 0 28px rgba(220, 20, 20, 0.45);
+  --glow-green: 0 0 10px rgba(92, 255, 26, 0.6);
+  --scanline-opacity: 0.45;
+}
+
+html[data-theme="doom"] .header {
+  background: linear-gradient(180deg, rgba(255, 85, 0, 0.12) 0%, rgba(220, 20, 20, 0.04) 55%, transparent 100%);
+}
+
+html[data-theme="doom"] .glitch {
+  text-shadow: 0 0 12px rgba(255, 85, 0, 0.8), 0 0 28px rgba(220, 20, 20, 0.55);
+  letter-spacing: 0.18em;
+}
+
+html[data-theme="doom"] .prompt {
+  text-shadow: 0 0 10px rgba(92, 255, 26, 0.65);
+}
+
+html[data-theme="doom"] .post-card {
+  border-left-width: 4px;
+}
+
+html[data-theme="doom"] .post-card:hover {
+  box-shadow: inset 0 0 18px rgba(255, 85, 0, 0.12), 0 0 12px rgba(220, 20, 20, 0.25);
+}
+
+/* Unified silky 60fps cross-theme morph via @property (armed after initial paint) */
+html.o32-theme-ready {
+  transition:
+    --bg-primary 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --bg-secondary 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --bg-terminal 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --neon-cyan 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --neon-magenta 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --neon-green 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --neon-yellow 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --text-primary 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --text-dim 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --border-color 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --surface-rgba 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --fab-rgba 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --code-btn-rgba 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --modal-backdrop 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --shadow-color 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --track-bg 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    --scanline-opacity 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* During continuous analog slider scrubbing, keep micro-smoothing nimble without lag */
+html.o32-theme-scrubbing {
+  transition:
+    --bg-primary 0.12s linear,
+    --bg-secondary 0.12s linear,
+    --bg-terminal 0.12s linear,
+    --neon-cyan 0.12s linear,
+    --neon-magenta 0.12s linear,
+    --neon-green 0.12s linear,
+    --neon-yellow 0.12s linear,
+    --text-primary 0.12s linear,
+    --text-dim 0.12s linear,
+    --border-color 0.12s linear,
+    --surface-rgba 0.12s linear,
+    --fab-rgba 0.12s linear,
+    --code-btn-rgba 0.12s linear,
+    --modal-backdrop 0.12s linear,
+    --shadow-color 0.12s linear,
+    --track-bg 0.12s linear,
+    --scanline-opacity 0.12s linear;
+}
+
+/* Only transition non-@property visual effects (shadows & CRT/glitch opacity) so child color
+   transitions never double-transition against @property variables on html */
+html.o32-theme-animating .glitch,
+html.o32-theme-animating .glitch::before,
+html.o32-theme-animating .glitch::after,
+html.o32-theme-animating .noise,
+html.o32-theme-animating .prompt {
+  transition:
+    text-shadow 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Live Interactive Theme Slider (Pure Bar — Header + [ Aa ] Reader Popover) */
+.o32-theme-bar {
+  display: inline-flex;
+  align-items: center;
+  width: min(240px, 72vw);
+  margin-top: 1rem;
+  padding: 0.45rem 0.65rem;
+  background: var(--bg-terminal);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+}
+
+.o32-theme-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta));
+  box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.55);
+  border: none;
+}
+
+.o32-theme-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bg-terminal);
+  border: 2px solid var(--neon-cyan);
+  box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.75);
+  cursor: grab;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.o32-theme-range::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.18);
+}
+
+.o32-theme-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bg-terminal);
+  border: 2px solid var(--neon-cyan);
+  box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.75);
+  cursor: grab;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.o32-theme-range::-moz-range-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.18);
+}
+
+/* Theme Slider inside [ Aa ] Reader Popover */
+.reader-popover-divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 0.65rem 0 0.55rem;
+}
+
+.reader-theme-slider-box {
+  display: flex;
+  align-items: center;
+  padding: 0.25rem 0.1rem 0.1rem;
+}
+
+/* ============================================================================
+   MOBILE COMFORT POLISH (Strictly <= 768px — Desktop > 768px 100% Unchanged)
+   ============================================================================ */
+@media (max-width: 768px) {
+  /* 1. Prevent iOS Safari auto-zoom on terminal input (<16px triggers zoom) */
+  .terminal-header .terminal-input,
+  .terminal-input {
+    font-size: 16px;
+  }
+
+  /* 2. Edge-to-edge native-feel full-screen reader modal (100dvh, no double scroll) */
+  .modal {
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .modal-content {
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
+    border: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+
+  .reader-topbar {
+    padding-top: calc(0.5rem + var(--safe-area-inset-top));
+    padding-left: max(0.65rem, var(--safe-area-inset-left));
+    padding-right: max(0.65rem, var(--safe-area-inset-right));
+    padding-bottom: 0.5rem;
+  }
+
+  .reader-btn {
+    min-height: 34px;
+    padding: 0.35rem 0.5rem;
+    font-size: 0.74rem;
+  }
+
+  /* 3. Readable long-form article typography (15.5px base scaled by --reader-scale)
+        + generous bottom clearance above floating FAB cluster (using px so root rem scaling doesn't shrink it) */
+  .post-article {
+    font-size: 15.5px;
+    padding: 1.15rem 1rem calc(132px + var(--safe-area-inset-bottom));
+  }
+
+  .post-article h1 {
+    font-size: 1.35rem;
+    line-height: 1.3;
+    padding-right: 0;
+  }
+
+  .post-article h2 {
+    font-size: 1.12rem;
+    line-height: 1.35;
+  }
+
+  .post-article h3 {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  .post-article .post-body p,
+  .post-article .post-body li,
+  .post-article .post-body blockquote {
+    font-size: 1em;
+    line-height: 1.72;
+  }
+
+  /* 4. Horizontally scrollable Markdown tables & clean wrapping for long URLs/hashes */
+  .post-article .post-body table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-collapse: collapse;
+    margin: 1rem 0;
+  }
+
+  .post-article .post-body th,
+  .post-article .post-body td {
+    white-space: nowrap;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.85em;
+  }
+
+  .post-article .post-body a,
+  .post-article .post-body code {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .post-article .post-body pre {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 0.82em;
+  }
+
+  .post-article .post-body pre code {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  /* 5. Larger touch-friendly theme slider thumb */
+  .o32-theme-range::-webkit-slider-thumb {
+    width: 22px;
+    height: 22px;
+  }
+
+  .o32-theme-range::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .reader-topbar {
+    gap: 0.25rem;
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+  }
+
+  .reader-topbar-actions {
+    gap: 0.25rem;
+  }
+
+  .reader-btn {
+    min-height: 32px;
+    padding: 0.3rem 0.38rem;
+    font-size: 0.68rem;
+  }
+
+  .reader-topbar-percent {
+    font-size: 0.68rem;
+    padding: 0.1rem 0.3rem;
+  }
+}
+
+@media print {
+  .o32-theme-bar {
+    display: none !important;
+  }
 }

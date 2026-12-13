@@ -158,11 +158,12 @@ class Offensive32Blog {
 	    ? post.tags.map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join('')
 	    : '';
 	  const slug = this.getSlugForPost(post);
+	  const savedBadge = window.O32Reader ? window.O32Reader.getSavedBadge(slug) : '';
 
 	  return `
 	    <a class="post-card" href="/p/${slug}/" data-post-id="${escapedId}" data-post-file="${escapedFile}">
 	      <div class="post-header">
-	        <h3 class="post-title">${escapedTitle}</h3>
+	        <h3 class="post-title">${escapedTitle}${savedBadge}</h3>
 	        <span class="post-date">${formattedDate}</span>
 	      </div>
 	      <p class="post-excerpt">${escapedExcerpt}</p>
@@ -223,17 +224,20 @@ throw new Error('MARKED_LIBRARY_NOT_LOADED');
 }
 
     const renderer = new marked.Renderer();
-    renderer.heading = ({ text, depth }) => {
-      const escapedText = escapeHtml(text);
-      const id = escapedText
+    renderer.heading = function({ tokens, text, depth }) {
+      const renderedHtml = (this && this.parser && tokens)
+        ? this.parser.parseInline(tokens)
+        : escapeHtml(text);
+      const plainText = String(text || '').replace(/<[^>]*>/g, '');
+      const id = plainText
         .toLowerCase()
         .replace(/—/g, '--')
         .replace(/:/g, '--')
         .replace(/[^\w\s-]/g, '')
         .replace(/\s+/g, '-')
         .replace(/-+/g, '-')
-        .trim();
-      return `<h${depth} id="${escapeHtml(id)}">${escapedText}</h${depth}>`;
+        .replace(/^-|-$/g, '') || 'section';
+      return `<h${depth} id="${escapeHtml(id)}">${renderedHtml}</h${depth}>`;
     };
 
     const htmlContent = marked.parse(markdown, { renderer });
@@ -255,11 +259,23 @@ throw new Error('MARKED_LIBRARY_NOT_LOADED');
     this.modal.classList.add('active');
     document.body.style.overflow = 'hidden';
 
+    const postSlug = this.getSlugForPost(post);
     if (opts.updateUrl !== false) {
-      const target = `/p/${this.getSlugForPost(post)}/`;
+      const target = `/p/${postSlug}/`;
       if (window.location.pathname !== target) {
         window.history.pushState({ post: post.id }, '', target);
       }
+    }
+
+    if (window.O32Reader) {
+      window.O32Reader.attach({
+        slug: postSlug,
+        title: post.title,
+        modalContent: this.modal.querySelector('.modal-content'),
+        article: this.postContent,
+        isStaticMirror: false,
+        onClose: () => this.closeModal(),
+      });
     }
 } catch (error) {
 console.error('Error:', error);
@@ -278,14 +294,17 @@ this.modal.classList.add('active');
 
     closeModal(push = true) {
         const wasOpen = this.modal.classList.contains('active');
+        if (window.O32Reader) window.O32Reader.destroy();
         this.modal.classList.remove('active');
         document.body.style.overflow = '';
+        if (wasOpen) this.renderPosts();
         if (push && wasOpen && (window.location.pathname !== '/' || window.location.hash || window.location.search)) {
           window.history.pushState(null, '', '/');
         }
     }
 
     closeModalSilent() {
+        if (window.O32Reader) window.O32Reader.destroy();
         this.modal.classList.remove('active');
         document.body.style.overflow = '';
     }
@@ -827,6 +846,9 @@ this.ipAddress = 'UNKNOWN';
             case 'top':
                 this.handleTop();
                 break;
+            case 'theme':
+                this.handleTheme(args);
+                break;
             default:
               this.printLine(`command not found: ${escapeHtml(cmd)}`, 'error');
               this.printLine(`Type 'help' for available commands`, 'info');
@@ -935,9 +957,8 @@ this.ipAddress = 'UNKNOWN';
   
       this.printLine('');
       this.printLine('Contact:', 'success');
-      this.printLine(' Email: msdbg@tuta.io', '');
+      this.printLine(' Email: contact@offensive32.com', '');
       this.printLine(' Website: <a href="https://offensive32.com" target="_blank" rel="noopener noreferrer">offensive32.com</a>', '');
-	  this.printLine(' Twitter/X: <a href="https://x.com/0xmsdbg" target="_blank" rel="noopener noreferrer">x.com/0xmsdbg</a>', '');
 	}
 
     handlePwd() {
@@ -998,7 +1019,37 @@ this.ipAddress = 'UNKNOWN';
         this.printLine('ifconfig        - Display IP address information', '');
         this.printLine('ipconfig        - Display IP address information', '');
         this.printLine('top             - Display system information', '');
+        this.printLine('theme [name]    - Switch blog theme (neon, invert, doom, redline, amber, green, disasm, dossier)', '');
         this.printLine('help            - Show this help message', '');
+    }
+
+    handleTheme(args) {
+        if (!window.O32Reader || typeof window.O32Reader.getThemes !== 'function') {
+            this.printLine('Theme engine unavailable.', 'error');
+            return;
+        }
+        const themes = window.O32Reader.getThemes();
+        if (!args.length) {
+            const cur = window.O32Reader.getTheme();
+            this.printLine('=== Available Themes ===', 'success');
+            this.printLine('');
+            themes.forEach((t) => {
+                const marker = t.id === cur ? ' * [ACTIVE]' : '';
+                this.printLine(`  ${t.id.padEnd(9)} - ${t.title}${marker}`, t.id === cur ? 'success' : '');
+            });
+            this.printLine('');
+            this.printLine('Usage: theme &lt;name&gt;  (e.g., theme redline)', 'info');
+            return;
+        }
+        const req = args[0].toLowerCase();
+        const match = themes.find((t) => t.id === req || t.title.toLowerCase() === req);
+        if (!match) {
+            this.printLine(`Unknown theme: ${escapeHtml(req)}`, 'error');
+            this.printLine(`Available: ${themes.map((t) => t.id).join(', ')}`, 'info');
+            return;
+        }
+        window.O32Reader.setTheme(match.id);
+        this.printLine(`Switched theme -> ${match.title}`, 'success');
     }
 
     handleIfconfig() {
