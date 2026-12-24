@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Epic Turla Selective Watering Hole IP Gating, Exploit Chaining, and Dual-Implant Rescuer Architecture Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 05 // EPIC TURLA — SELECTIVE WATERING HOLES &amp; "RESCUER" FAIL-SAFE</text>
+  <text x="36" y="62" class="mono sub">ERA: 2012–2014  |  ~100 COMPROMISED PORTALS (45+ COUNTRIES)  |  WIPBOT / TAVDIG (MITRE S0091)</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.45"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">SURGICAL // PIPELINE</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- PANEL 1: SELECTIVE WATERING HOLE GATING -->
+  <text x="36" y="106" class="mono tag">[01] PINPOINT WATERING HOLE IP GATING &amp; EXPLOIT CHAIN</text>
+
+  <rect x="36" y="122" width="244" height="152" rx="6" fill="#11161f" stroke="#00fff9" stroke-width="1.4"/>
+  <rect x="36" y="122" width="244" height="24" rx="6" fill="#0d252b"/>
+  <text x="48" y="138" class="mono c">~100 COMPROMISED SITES</text>
+  <text x="48" y="166" class="mono h">Municipal &amp; Gov Portals</text>
+  <text x="48" y="186" class="mono p">Spain, Romania, Poland, etc.</text>
+  <text x="48" y="206" class="mono p">Injected JS profiler collects:</text>
+  <text x="48" y="224" class="mono a">IP, OS, Browser, Java, Flash</text>
+  <text x="48" y="256" class="mono p">Checks visitor source CIDR</text>
+
+  <!-- Branch A: Non-Target -->
+  <line x1="280" y1="162" x2="368" y2="162" stroke="#00ff41" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrGreen)"/>
+  <text x="324" y="152" text-anchor="middle" class="mono g">Civilian</text>
+  <rect x="372" y="126" width="252" height="72" rx="6" fill="#0e1913" stroke="#00ff41" stroke-opacity="0.6"/>
+  <text x="386" y="150" class="mono g">CLEAN BENIGN PAGE ONLY</text>
+  <text x="386" y="170" class="mono p">Researcher / regular visitor</text>
+  <text x="386" y="186" class="mono p">Zero-days remain unburned</text>
+
+  <!-- Branch B: Diplomatic IP Match -->
+  <line x1="280" y1="234" x2="368" y2="234" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+  <text x="324" y="224" text-anchor="middle" class="mono r">Gov IP!</text>
+  <rect x="372" y="210" width="252" height="106" rx="6" fill="#1b0f14" stroke="#ff2a55" stroke-width="1.6"/>
+  <text x="386" y="232" class="mono r">EXPLOIT / SOCIAL ENG STAGE</text>
+  <text x="386" y="252" class="mono h">PDF: CVE-2013-3346 (UAF)</text>
+  <text x="386" y="270" class="mono a">+ CVE-2013-5065 (NDProxy LPE)</text>
+  <text x="386" y="288" class="mono p">Or IE/Java (CVE-2013-1347/2465)</text>
+  <text x="386" y="305" class="mono p">Fallback: Trojan Flash installer</text>
+
+  <!-- Arrow to Stage 1 Triage -->
+  <line x1="624" y1="262" x2="684" y2="262" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="688" y="126" width="476" height="190" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.5"/>
+  <rect x="688" y="126" width="476" height="26" rx="6" fill="#261c0c"/>
+  <text x="704" y="143" class="mono a">STAGE-1 TRIAGE &amp; HUMAN PROMOTION GATE (EPIC / TAVDIG)</text>
+  <text x="704" y="172" class="mono h">Native LOTL Recon Commands:</text>
+  <text x="704" y="194" class="mono c">systeminfo  |  tasklist /v  |  net view /domain</text>
+  <text x="704" y="216" class="mono p">Checks for Wireshark, Tcpdump, OllyDbg &amp; AV products</text>
+  <line x1="704" y1="232" x2="1148" y2="232" stroke="#29241b"/>
+  <text x="704" y="254" class="mono g">Confirmed High-Value Ministry / Embassy?</text>
+  <text x="704" y="274" class="mono p">-&gt; YES: Human operators promote host to Carbon or Snake</text>
+  <text x="704" y="294" class="mono r">-&gt; NO / Sandbox: Abandon host — Tier-2 tooling stays hidden</text>
+
+  <!-- Divider -->
+  <line x1="36" y1="342" x2="1164" y2="342" stroke="#1d2838"/>
+
+  <!-- PANEL 2: DUAL-IMPLANT RESCUER + RSA PHP PROXY -->
+  <text x="36" y="372" class="mono tag">[02] DUAL-IMPLANT "RESCUER" FAIL-SAFE &amp; ASYMMETRIC PHP PROXY C2</text>
+
+  <!-- Compromised Host Box -->
+  <rect x="36" y="392" width="376" height="226" rx="6" fill="#11161f" stroke="#00fff9" stroke-width="1.5"/>
+  <rect x="36" y="392" width="376" height="26" rx="6" fill="#0d252b"/>
+  <text x="52" y="409" class="mono c">PROMOTED DIPLOMATIC WORKSTATION</text>
+
+  <rect x="54" y="434" width="340" height="74" rx="5" fill="#191015" stroke="#ff2a55"/>
+  <text x="68" y="456" class="mono r">TIER-2 PRIMARY: Carbon / Snake</text>
+  <text x="68" y="476" class="mono p">Heavy espionage &amp; long-term exfil</text>
+  <text x="68" y="494" class="mono a">If Carbon C2 is sinkholed -&gt; Epic rescues it</text>
+
+  <rect x="54" y="524" width="340" height="76" rx="5" fill="#0e1a21" stroke="#00ff41"/>
+  <text x="68" y="546" class="mono g">TIER-1 FAIL-SAFE: Epic ("Rescuer")</text>
+  <text x="68" y="566" class="mono p">Kept running on separate C2 infrastructure</text>
+  <text x="68" y="584" class="mono c">Pushes fresh configs to revive Carbon</text>
+
+  <!-- Arrows to PHP Proxy -->
+  <line x1="412" y1="471" x2="488" y2="471" stroke="#ff2a55" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrRed)"/>
+  <line x1="412" y1="562" x2="488" y2="562" stroke="#00ff41" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="450" y="548" text-anchor="middle" class="mono g">bzip2+</text>
+  <text x="450" y="578" text-anchor="middle" class="mono g">Base64</text>
+
+  <!-- PHP Proxy Relay -->
+  <rect x="492" y="392" width="356" height="226" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.5"/>
+  <rect x="492" y="392" width="356" height="26" rx="6" fill="#261c0c"/>
+  <text x="508" y="409" class="mono a">HACKED 3RD-PARTY PHP RELAY</text>
+  <text x="508" y="440" class="mono h">Modular PHP Scripts (CrySyS / Kaspersky):</text>
+  <text x="508" y="462" class="mono c">in.php        -&gt; victim check-ins &amp; metadata</text>
+  <text x="508" y="481" class="mono c">ginf / bfile  -&gt; tasking &amp; payload drops</text>
+  <text x="508" y="500" class="mono c">delfile.php   -&gt; artifact housekeeping</text>
+  <rect x="508" y="520" width="324" height="80" rx="4" fill="#18140d" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="520" y="542" class="mono a">RSA Public-Key Log Shielding:</text>
+  <text x="520" y="562" class="mono p">Relay holds ONLY the RSA public key.</text>
+  <text x="520" y="580" class="mono p">Seized relay logs are unreadable to DFIR!</text>
+
+  <!-- Arrow to Hidden Mothership -->
+  <line x1="848" y1="505" x2="906" y2="505" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <!-- Hidden Mothership -->
+  <rect x="910" y="392" width="254" height="226" rx="6" fill="#170f14" stroke="#ff2a55" stroke-width="1.5"/>
+  <rect x="910" y="392" width="254" height="26" rx="6" fill="#2d111a"/>
+  <text x="924" y="409" class="mono r">OFFLINE MOTHERSHIP</text>
+  <text x="924" y="446" class="mono h">FSB Center 16 Ops</text>
+  <text x="924" y="472" class="mono p">Receives forwarded TCP</text>
+  <text x="924" y="490" class="mono p">traffic from PHP proxies</text>
+  <rect x="924" y="516" width="226" height="82" rx="4" fill="#0d080b" stroke="#591c2d"/>
+  <text x="936" y="540" class="mono r">Holds Offline RSA</text>
+  <text x="936" y="558" class="mono r">Private Key</text>
+  <text x="936" y="582" class="mono p">Decrypts victim archives</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 05 // EPIC TURLA (2012–2014)</text>
+</svg>

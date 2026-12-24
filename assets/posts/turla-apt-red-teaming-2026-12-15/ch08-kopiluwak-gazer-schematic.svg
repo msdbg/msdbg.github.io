@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="2017 Instagram Dead-Drop Resolver, KopiLuwak CLI-Keyed RC4 Guardrail, and Gazer Anti-Analysis Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="50%" stop-color="#ff2a55"/>
+      <stop offset="100%" stop-color="#ffb000"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 08 // 2017 — INSTAGRAM DEAD-DROP C2, KOPILUWAK GUARDRAIL &amp; GAZER</text>
+  <text x="36" y="62" class="mono sub">ERA: 2017  |  ESET, KASPERSKY &amp; PROOFPOINT (G20 HAMBURG)  |  MITRE S0168 (GAZER)</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#ffb000" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono a">DEAD-DROP // KEYED</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- TOP PANEL: Instagram Dead-Drop Resolver -->
+  <text x="36" y="106" class="mono tag">[01] SOCIAL MEDIA DEAD-DROP RESOLVER (BRITNEY SPEARS' INSTAGRAM)</text>
+
+  <rect x="36" y="122" width="234" height="126" rx="6" fill="#11161f" stroke="#00fff9"/>
+  <text x="50" y="148" class="mono c">1. Backdoored Firefox Ext</text>
+  <text x="50" y="170" class="mono p">Delivered via watering hole</text>
+  <text x="50" y="190" class="mono p">Zero hardcoded C2 domain</text>
+  <text x="50" y="212" class="mono g">Fetches public instagram.com</text>
+  <text x="50" y="232" class="mono p">HTTPS photo comment JSON</text>
+
+  <line x1="270" y1="185" x2="318" y2="185" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <rect x="322" y="122" width="356" height="126" rx="6" fill="#171018" stroke="#ff2a55"/>
+  <text x="338" y="148" class="mono r">2. Custom Hash Match on Public Comments</text>
+  <rect x="338" y="160" width="324" height="32" rx="4" fill="#0d080d" stroke="#521d33"/>
+  <text x="348" y="180" class="mono a">#2hot make loved to her, uupss HHot #X</text>
+  <text x="338" y="212" class="mono p">Iterates comments -&gt; matches target hash</text>
+  <text x="338" y="232" class="mono c">Regex extracts hidden bit.ly short-link token</text>
+
+  <line x1="678" y1="185" x2="726" y2="185" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="730" y="122" width="434" height="126" rx="6" fill="#11161f" stroke="#ffb000"/>
+  <text x="746" y="148" class="mono a">3. Dynamic C2 Rotation Without Recompiling</text>
+  <text x="746" y="172" class="mono h">https://bit.ly/&lt;token&gt;  ===&gt;  Active Turla C2</text>
+  <text x="746" y="196" class="mono p">If C2 is burned, operator posts a new Instagram comment</text>
+  <text x="746" y="216" class="mono p">Initial DNS/TLS telemetry looks like benign social media</text>
+  <text x="746" y="234" class="mono g">All infected extensions rotate automatically</text>
+
+  <line x1="36" y1="274" x2="1164" y2="274" stroke="#1d2838"/>
+
+  <!-- BOTTOM LEFT: KopiLuwak CLI Guardrail -->
+  <text x="36" y="302" class="mono tag">[02] KOPILUWAK — CLI-KEYED RC4 EXECUTION GUARDRAIL</text>
+
+  <rect x="36" y="320" width="552" height="300" rx="6" fill="#10151e" stroke="#00ff41" stroke-opacity="0.55"/>
+
+  <rect x="56" y="338" width="512" height="58" rx="4" fill="#090e14" stroke="#00fff9" stroke-opacity="0.5"/>
+  <text x="70" y="358" class="mono p">Scheduled Task ("PolicyConverter") Invocation:</text>
+  <text x="70" y="381" class="mono c">wscript.exe appidpolicyconverter.js FileTypeXML <tspan fill="#ffb000" font-weight="700">gwVAj83JsiqTz5fG</tspan></text>
+
+  <!-- Sandbox branch -->
+  <rect x="56" y="418" width="244" height="182" rx="5" fill="#1b0f14" stroke="#ff2a55"/>
+  <text x="70" y="442" class="mono r">ANALYST / SANDBOX RUN</text>
+  <text x="70" y="464" class="mono p">Runs .js file alone</text>
+  <text x="70" y="482" class="mono p">without CLI argument</text>
+  <rect x="70" y="500" width="216" height="44" rx="4" fill="#0f070a" stroke="#591c2d"/>
+  <text x="178" y="526" text-anchor="middle" class="mono r">[X] RC4 KEY MISSING</text>
+  <text x="70" y="566" class="mono p">Core Base64 payload stays</text>
+  <text x="70" y="584" class="mono p">encrypted &amp; completely inert</text>
+
+  <!-- Real victim branch -->
+  <rect x="324" y="418" width="244" height="182" rx="5" fill="#0e1b14" stroke="#00ff41"/>
+  <text x="338" y="442" class="mono g">SCHEDULED TASK RUN</text>
+  <text x="338" y="464" class="mono p">Passes 16-char RC4 key:</text>
+  <text x="338" y="482" class="mono a">gwVAj83JsiqTz5fG</text>
+  <rect x="338" y="500" width="216" height="44" rx="4" fill="#08140d" stroke="#1b4d2b"/>
+  <text x="446" y="526" text-anchor="middle" class="mono g">[OK] DECRYPTS IN MEM</text>
+  <text x="338" y="566" class="mono p">Runs via eval(), profiles</text>
+  <text x="338" y="584" class="mono p">host &amp; POSTs to hacked site</text>
+
+  <!-- BOTTOM RIGHT: Gazer / WhiteBear -->
+  <text x="612" y="302" class="mono tag">[03] GAZER (WHITEBEAR) — ANTI-ANALYSIS C++ BACKDOOR</text>
+
+  <rect x="612" y="320" width="552" height="300" rx="6" fill="#10151e" stroke="#ffb000" stroke-opacity="0.55"/>
+
+  <rect x="632" y="340" width="512" height="76" rx="5" fill="#151b26" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="648" y="364" class="mono a">1. Shell-Company Code Signing + Timestomping</text>
+  <text x="648" y="384" class="mono p">Valid Comodo certificate issued to "Solid. Loop Ltd" (2015)</text>
+  <text x="648" y="402" class="mono c">Forged PE compile timestamp back to 2002 to scramble timelines</text>
+
+  <rect x="632" y="432" width="512" height="76" rx="5" fill="#151b26" stroke="#00fff9" stroke-opacity="0.6"/>
+  <text x="648" y="456" class="mono c">2. Custom 3DES + RSA (Bypasses Windows CryptoAPI Hooks)</text>
+  <text x="648" y="476" class="mono p">Avoids CryptoAPI calls that EDRs hook to dump cleartext C2</text>
+  <text x="648" y="494" class="mono p">Encrypts tasking, local logs &amp; compromised-website C2 relays</text>
+
+  <rect x="632" y="524" width="512" height="76" rx="5" fill="#151b26" stroke="#ff2a55" stroke-opacity="0.6"/>
+  <text x="648" y="548" class="mono r">3. Anti-YARA Noise &amp; Obfuscated Named Pipes</text>
+  <text x="648" y="568" class="mono p">Injected randomized strings &amp; video-game references per build</text>
+  <text x="648" y="586" class="mono p">XOR-encoded named pipes &amp; mutexes for stealthy local IPC</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 08 // INSTAGRAM C2, GAZER &amp; KOPILUWAK (2017)</text>
+</svg>

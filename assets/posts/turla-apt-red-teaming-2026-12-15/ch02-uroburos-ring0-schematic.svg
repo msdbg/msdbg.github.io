@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Project Uroburos Ring-0 IRP Hooking, Encrypted Virtual File System, and NDIS Portless C2 Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 02 // PROJECT UROBUROS — RING-0 IRP HOOKING, ENCRYPTED VFS &amp; NDIS C2</text>
+  <text x="36" y="62" class="mono sub">ERA: 2003–2005  |  TARGET: WINDOWS 2000 / XP KERNEL  |  LINEAGE: SNAKE ROOTKIT (MITRE S0022)</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.45"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">OFFENSIVE32 // RING-0</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- RING 3 BAND -->
+  <rect x="36" y="96" width="1128" height="118" rx="6" fill="#0e141e" stroke="#283952" stroke-width="1.2"/>
+  <text x="52" y="118" class="mono tag">USERLAND (RING 3) — SECURITY TOOLS &amp; OS UTILITIES</text>
+
+  <rect x="52" y="132" width="320" height="68" rx="5" fill="#131b26" stroke="#00fff9" stroke-opacity="0.6"/>
+  <text x="68" y="155" class="mono h">AV Scanner / Dir Enumeration</text>
+  <text x="68" y="174" class="mono p">Calls FindFirstFile / NtQueryDirectoryFile</text>
+  <text x="68" y="190" class="mono g">Receives sanitized "CLEAN" directory list</text>
+
+  <rect x="436" y="132" width="328" height="68" rx="5" fill="#131b26" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="452" y="155" class="mono h">Uroburos Userland Orchestrator</text>
+  <text x="452" y="174" class="mono a">Reads/Writes \\.\Hd1 &amp; \\.\Hd2 handles</text>
+  <text x="452" y="190" class="mono p">Bypasses standard NTFS MFT timelines</text>
+
+  <rect x="828" y="132" width="320" height="68" rx="5" fill="#131b26" stroke="#3a5273"/>
+  <text x="844" y="155" class="mono h">Windows Firewall / netstat / pcap</text>
+  <text x="844" y="174" class="mono p">Monitors tcpip.sys sockets &amp; open ports</text>
+  <text x="844" y="190" class="mono g">Sees ZERO listening sockets or triggers</text>
+
+  <!-- RING BOUNDARY -->
+  <line x1="36" y1="242" x2="1164" y2="242" stroke="#ff2a55" stroke-width="1.5" stroke-dasharray="8,5"/>
+  <rect x="458" y="229" width="284" height="26" rx="13" fill="#240c14" stroke="#ff2a55"/>
+  <text x="600" y="246" text-anchor="middle" class="mono r">KERNEL PRIVILEGE BOUNDARY (RING 0)</text>
+
+  <!-- RING 0 BAND -->
+  <rect x="36" y="266" width="1128" height="356" rx="6" fill="#0d1118" stroke="#ff2a55" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="52" y="290" class="mono r">KERNEL SPACE (RING 0) — UROBUROS DRIVER SUBSYSTEMS</text>
+
+  <!-- Column 1: IRP Hook -->
+  <rect x="52" y="308" width="344" height="296" rx="6" fill="#121620" stroke="#ff2a55" stroke-opacity="0.6"/>
+  <rect x="52" y="308" width="344" height="26" rx="6" fill="#291119"/>
+  <text x="66" y="325" class="mono r">[1] PASSIVE AV BYPASS — IRP HOOKING</text>
+
+  <rect x="70" y="350" width="308" height="58" rx="4" fill="#171d29" stroke="#30415c"/>
+  <text x="84" y="372" class="mono h">I/O Manager (IoCallDriver)</text>
+  <text x="84" y="392" class="mono p">Dispatches IRP to NTFS DRIVER_OBJECT</text>
+
+  <line x1="224" y1="408" x2="224" y2="438" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="70" y="442" width="308" height="72" rx="4" fill="#240f17" stroke="#ff2a55"/>
+  <text x="84" y="464" class="mono r">Hijacked MajorFunction Pointer</text>
+  <text x="84" y="483" class="mono h">IRP_MJ_DIRECTORY_CONTROL</text>
+  <text x="84" y="502" class="mono p">Strips driver &amp; container from output buffer</text>
+
+  <line x1="224" y1="514" x2="224" y2="542" stroke="#00fff9" stroke-width="1.8" marker-end="url(#arrCyan)"/>
+
+  <rect x="70" y="546" width="308" height="44" rx="4" fill="#0f1b24" stroke="#00fff9" stroke-opacity="0.5"/>
+  <text x="224" y="572" text-anchor="middle" class="mono c">Real NTFS.sys -&gt; Sanitized Buffer Up</text>
+
+  <!-- Column 2: Encrypted VFS -->
+  <rect x="428" y="308" width="344" height="296" rx="6" fill="#121620" stroke="#ffb000" stroke-opacity="0.6"/>
+  <rect x="428" y="308" width="344" height="26" rx="6" fill="#261c0c"/>
+  <text x="442" y="325" class="mono a">[2] ENCRYPTED VIRTUAL FILE SYSTEM</text>
+
+  <rect x="446" y="350" width="308" height="74" rx="4" fill="#1c1811" stroke="#ffb000"/>
+  <text x="460" y="373" class="mono a">Mounted Virtual Device Handles</text>
+  <text x="460" y="393" class="mono h">\\.\Hd1  &amp;  \\.\Hd2</text>
+  <text x="460" y="412" class="mono p">Internal NTFS &amp; FAT16 storage volumes</text>
+
+  <line x1="600" y1="424" x2="600" y2="452" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="446" y="456" width="308" height="62" rx="4" fill="#171d29" stroke="#30415c"/>
+  <text x="460" y="479" class="mono h">Symmetric Cipher: CAST-128</text>
+  <text x="460" y="499" class="mono p">Encrypts configs, queues, logs &amp; modules</text>
+
+  <rect x="446" y="534" width="308" height="56" rx="4" fill="#0f1b24" stroke="#00ff41" stroke-opacity="0.45"/>
+  <text x="460" y="556" class="mono g">Forensic Impact:</text>
+  <text x="460" y="575" class="mono p">Hidden container masked by IRP hook</text>
+
+  <!-- Column 3: NDIS Hook -->
+  <rect x="804" y="308" width="344" height="296" rx="6" fill="#121620" stroke="#00fff9" stroke-opacity="0.6"/>
+  <rect x="804" y="308" width="344" height="26" rx="6" fill="#0d252b"/>
+  <text x="818" y="325" class="mono c">[3] PORTLESS C2 — NDIS HOOKING</text>
+
+  <rect x="822" y="350" width="308" height="58" rx="4" fill="#171d29" stroke="#30415c"/>
+  <text x="836" y="372" class="mono h">Raw Ethernet Frames (NIC Driver)</text>
+  <text x="836" y="392" class="mono p">Arrives below tcpip.sys &amp; host firewall</text>
+
+  <line x1="976" y1="408" x2="976" y2="438" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <rect x="822" y="442" width="308" height="74" rx="4" fill="#0d2229" stroke="#00fff9"/>
+  <text x="836" y="464" class="mono c">NDIS Layer Passive Sniffer</text>
+  <text x="836" y="484" class="mono p">Matches crafted operator "magic" packet</text>
+  <text x="836" y="503" class="mono r">Returns NDIS_STATUS_NOT_ACCEPTED</text>
+
+  <rect x="822" y="534" width="308" height="56" rx="4" fill="#240f17" stroke="#ff2a55" stroke-opacity="0.5"/>
+  <text x="836" y="556" class="mono r">Frame Dropped Pre-TCP/IP:</text>
+  <text x="836" y="575" class="mono p">No bind(), no open port, no firewall log</text>
+
+  <!-- Arrows crossing Ring boundary -->
+  <line x1="212" y1="200" x2="212" y2="306" stroke="#00fff9" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrCyan)"/>
+  <line x1="600" y1="200" x2="600" y2="306" stroke="#ffb000" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrAmber)"/>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 02 // PROJECT UROBUROS (2003–2005)</text>
+</svg>

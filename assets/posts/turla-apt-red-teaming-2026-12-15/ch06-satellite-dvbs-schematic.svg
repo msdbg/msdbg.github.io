@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Satellite Turla Asymmetric DVB-S Hijacking and Source-IP Spoofing C2 Triangle Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 06 // SATELLITE TURLA — ASYMMETRIC DVB-S HIJACKING &amp; IP SPOOFING</text>
+  <text x="36" y="62" class="mono sub">ERA: ~2007–2015  |  MIDDLE EAST &amp; AFRICA TRANSPONDERS  |  &lt;$1,000 HARDWARE  |  RFC 2827 / BCP 38 ABUSE</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.45"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">ORBITAL // C2 TRIANGLE</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Top Center: Geostationary Satellite -->
+  <rect x="404" y="102" width="392" height="100" rx="6" fill="#0e1b24" stroke="#00fff9" stroke-width="1.8"/>
+  <rect x="404" y="102" width="392" height="24" rx="6" fill="#0c2c36"/>
+  <text x="600" y="118" text-anchor="middle" class="mono c">GEOSTATIONARY SATELLITE TRANSPONDER (DVB-S)</text>
+  <text x="600" y="146" text-anchor="middle" class="mono h">Unencrypted Broadcast Downlink Footprint</text>
+  <text x="600" y="166" text-anchor="middle" class="mono p">Covers thousands of km² (Middle East / Africa ISPs)</text>
+  <text x="600" y="186" text-anchor="middle" class="mono a">All subscriber downstream IP packets beamed in cleartext</text>
+
+  <!-- Left Downlink Arrow (Satellite -> Innocent Subscriber) -->
+  <line x1="480" y1="202" x2="236" y2="306" stroke="#00fff9" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrCyan)"/>
+  <text x="308" y="244" text-anchor="middle" class="mono c">[2] Broadcast Downlink</text>
+  <text x="308" y="260" text-anchor="middle" class="mono p">(Same packet to subscriber)</text>
+
+  <!-- Right Downlink Arrow (Satellite -> Turla C2) -->
+  <line x1="720" y1="202" x2="960" y2="306" stroke="#ffb000" stroke-width="2.2" marker-end="url(#arrAmber)"/>
+  <text x="892" y="244" text-anchor="middle" class="mono a">[2b] Passive Sniffing</text>
+  <text x="892" y="260" text-anchor="middle" class="mono p">(SkyStar DVB-S + dvbsnoop)</text>
+
+  <!-- Bottom Left: Innocent Satellite Subscriber -->
+  <rect x="36" y="310" width="346" height="162" rx="6" fill="#11161f" stroke="#3a5273" stroke-width="1.5"/>
+  <rect x="36" y="310" width="346" height="26" rx="6" fill="#182230"/>
+  <text x="52" y="327" class="mono c">INNOCENT SATELLITE SUBSCRIBER</text>
+  <text x="52" y="356" class="mono h">Hijacked IP: 198.51.100.42</text>
+  <text x="52" y="376" class="mono p">Located in Congo / Lebanon / UAE / etc.</text>
+  <rect x="52" y="390" width="314" height="66" rx="4" fill="#0b1017" stroke="#243347"/>
+  <text x="64" y="410" class="mono g">[3] Port 10080 (or 80) is CLOSED</text>
+  <text x="64" y="428" class="mono p">Firewall/NAT silently DROPS unsolicited SYN</text>
+  <text x="64" y="446" class="mono p">Never sends TCP RST -&gt; session stays alive</text>
+
+  <!-- Bottom Right: Turla Receiver & Spoofer -->
+  <rect x="818" y="310" width="346" height="162" rx="6" fill="#170f14" stroke="#ff2a55" stroke-width="1.8"/>
+  <rect x="818" y="310" width="346" height="26" rx="6" fill="#2d111a"/>
+  <text x="834" y="327" class="mono r">TURLA LINUX C2 BOX (&lt;$1,000 GEAR)</text>
+  <text x="834" y="356" class="mono h">Dish + LNB + PCI DVB-S Card</text>
+  <text x="834" y="376" class="mono a">Zero RF emission — untraceable location</text>
+  <rect x="834" y="390" width="314" height="66" rx="4" fill="#0f070a" stroke="#591c2d"/>
+  <text x="846" y="410" class="mono r">[4] Captures Victim SYN &amp; ISN</text>
+  <text x="846" y="428" class="mono p">Forges SYN-ACK with Src IP = 198.51.100.42</text>
+  <text x="846" y="446" class="mono a">Sends over landline ISP lacking BCP 38</text>
+
+  <!-- Bottom Center: Infected Diplomatic Workstation -->
+  <rect x="424" y="492" width="352" height="126" rx="6" fill="#11161f" stroke="#00ff41" stroke-width="1.6"/>
+  <rect x="424" y="492" width="352" height="26" rx="6" fill="#0d2616"/>
+  <text x="600" y="509" text-anchor="middle" class="mono g">INFECTED DIPLOMATIC WORKSTATION</text>
+  <text x="600" y="538" text-anchor="middle" class="mono h">Carbon / Snake Stage-2 Implant</text>
+  <text x="600" y="558" text-anchor="middle" class="mono p">Beacons to harvested subscriber IP:10080</text>
+  <text x="600" y="578" text-anchor="middle" class="mono c">Completes 3-way TCP handshake with forged</text>
+  <text x="600" y="596" text-anchor="middle" class="mono c">SYN-ACK -&gt; streams stolen docs via sky</text>
+
+  <!-- Victim -> Satellite (via Ground Station / Left route) -->
+  <path d="M 424 555 L 208 555 L 208 476" fill="none" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <text x="208" y="578" text-anchor="middle" class="mono c">[1] Victim TCP SYN + Exfil -&gt; Sat ISP Ground Station</text>
+
+  <!-- Turla -> Victim (Spoofed Terrestrial Landline) -->
+  <path d="M 991 472 L 991 555 L 780 555" fill="none" stroke="#ff2a55" stroke-width="2.2" marker-end="url(#arrRed)"/>
+  <text x="990" y="578" text-anchor="middle" class="mono r">[5] Spoofed Landline Reply (Src = Sat IP)</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 06 // SATELLITE TURLA (2015)</text>
+</svg>

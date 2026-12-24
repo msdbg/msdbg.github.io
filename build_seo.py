@@ -62,8 +62,7 @@ POST_TEMPLATE = """<!DOCTYPE html>
 <meta property="og:title" content="{title_esc}">
 <meta property="og:description" content="{excerpt_esc}">
 <meta property="og:url" content="{canonical}">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="{title_esc}">
+{social_image_meta}<meta name="twitter:title" content="{title_esc}">
 <meta name="twitter:description" content="{excerpt_esc}">
 <meta name="o32:legacy-id" content="{legacy_id_esc}">
 <meta name="theme-color" content="#0a0a0a">
@@ -167,19 +166,60 @@ def main() -> None:
         body_html = md_to_html(md_text, p.get("assetsDir"))
         canonical = f"{SITE}/p/{slug}/"
         legacy_id_url = quote(legacy_id, safe="")
-        jsonld = json.dumps(
-            {
-                "@context": "https://schema.org",
-                "@type": "BlogPosting",
-                "headline": title,
-                "description": excerpt,
-                "datePublished": date_iso,
-                "author": {"@type": "Person", "name": author},
-                "mainEntityOfPage": canonical,
-                "url": canonical,
-            },
-            ensure_ascii=False,
-        )
+        og_image_url = None
+        og_image_dims = None
+        img_field = p.get("image")
+        if img_field:
+            if img_field.startswith(("http://", "https://")):
+                og_image_url = img_field
+            elif img_field.startswith("/"):
+                og_image_url = f"{SITE}{img_field}"
+            elif p.get("assetsDir"):
+                enc_img = "/".join(quote(unquote(part), safe="") for part in img_field.split("/"))
+                og_image_url = f"{SITE}/assets/posts/{quote(p['assetsDir'])}/{enc_img}"
+                local_img = ROOT / "assets" / "posts" / p["assetsDir"] / img_field
+                if local_img.exists():
+                    try:
+                        from PIL import Image
+                        with Image.open(local_img) as im:
+                            og_image_dims = im.size
+                    except Exception:
+                        pass
+        if og_image_url:
+            og_img_esc = html.escape(og_image_url, quote=True)
+            title_q = html.escape(title, quote=True)
+            img_ext = img_field.lower().rsplit(".", 1)[-1] if "." in img_field else "jpeg"
+            mime = {"jpg": "image/jpeg", "jpeg": "image/jpeg", "png": "image/png", "webp": "image/webp"}.get(img_ext, "image/jpeg")
+            dims_tags = (
+                f'<meta property="og:image:width" content="{og_image_dims[0]}">\n'
+                f'<meta property="og:image:height" content="{og_image_dims[1]}">\n'
+                if og_image_dims
+                else ""
+            )
+            social_image_meta = (
+                f'<meta property="og:image" content="{og_img_esc}">\n'
+                f'<meta property="og:image:type" content="{mime}">\n'
+                f"{dims_tags}"
+                f'<meta property="og:image:alt" content="{title_q}">\n'
+                f'<meta name="twitter:card" content="summary_large_image">\n'
+                f'<meta name="twitter:image" content="{og_img_esc}">\n'
+                f'<meta name="twitter:image:alt" content="{title_q}">\n'
+            )
+        else:
+            social_image_meta = '<meta name="twitter:card" content="summary">\n'
+        ld_obj = {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": title,
+            "description": excerpt,
+            "datePublished": date_iso,
+            "author": {"@type": "Person", "name": author},
+            "mainEntityOfPage": canonical,
+            "url": canonical,
+        }
+        if og_image_url:
+            ld_obj["image"] = og_image_url
+        jsonld = json.dumps(ld_obj, ensure_ascii=False)
         out_dir = OUT_P / slug
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(
@@ -188,6 +228,7 @@ def main() -> None:
                 excerpt_esc=html.escape(excerpt, quote=True),
                 author_esc=html.escape(author),
                 canonical=canonical,
+                social_image_meta=social_image_meta,
                 legacy_id_esc=html.escape(legacy_id),
                 legacy_id_url=legacy_id_url,
                 date_iso=html.escape(date_iso),

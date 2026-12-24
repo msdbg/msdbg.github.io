@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Moonlight Maze LOKI2 ICMP Tunneling and Multi-Hop Infrastructure Laundering Technical Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="headerBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <linearGradient id="payloadGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2b0d17"/>
+      <stop offset="100%" stop-color="#42111f"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.5px; }
+    .subtitle { font-size: 12px; fill: #7c8da6; letter-spacing: 1px; }
+    .section-tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .node-title { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .node-sub { font-size: 11px; fill: #8fa1ba; }
+    .node-accent { font-size: 11px; fill: #00fff9; }
+    .node-warn { font-size: 11px; fill: #ffb000; }
+    .node-red { font-size: 11px; fill: #ff5c7c; }
+    .node-green { font-size: 11px; fill: #00ff41; }
+    .pkt-hdr { font-size: 12px; font-weight: 700; fill: #e8eef7; }
+    .pkt-meta { font-size: 10.5px; fill: #8fa1ba; }
+    .callout { font-size: 12px; fill: #cbd6e6; }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+
+  <!-- Top Header Strip -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#headerBar)"/>
+  <text x="36" y="42" class="mono title">FIG 01 // MOONLIGHT MAZE — LOKI2 ICMP TUNNELING &amp; RELAY LAUNDERING</text>
+  <text x="36" y="62" class="mono subtitle">ERA: 1996–1999  |  SOURCE: PHRACK #49/#51 &amp; KASPERSKY HRTEST ARCHIVE  |  CVE-1999-0067 (phf)</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.45"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono node-accent">OFFENSIVE32 // ARCHIVE</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838" stroke-width="1"/>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL 1: MULTI-HOP INFRASTRUCTURE LAUNDERING                           -->
+  <!-- ====================================================================== -->
+  <text x="36" y="108" class="mono section-tag">[01] MULTI-HOP OPERATIONAL RELAY CHAIN</text>
+
+  <!-- Node 1: FSB Center 16 / Dial-up -->
+  <rect x="36" y="128" width="215" height="122" rx="6" fill="#11161f" stroke="#ff2a55" stroke-width="1.5"/>
+  <rect x="36" y="128" width="215" height="24" rx="6" fill="#291119"/>
+  <text x="48" y="144" class="mono node-red">OPERATOR ORIGIN</text>
+  <text x="48" y="172" class="mono node-title">FSB Center 16</text>
+  <text x="48" y="191" class="mono node-sub">Moscow ISP Dial-Up Pool</text>
+  <text x="48" y="210" class="mono node-warn">ppp63[.]cityline[.]ru</text>
+  <text x="48" y="234" class="mono node-sub">Never connects directly</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="251" y1="189" x2="310" y2="189" stroke="#ff2a55" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrowRed)"/>
+  <text x="280" y="177" text-anchor="middle" class="mono node-red">Hop 1</text>
+
+  <!-- Node 2: Compromised Unix Relays (HRTest) -->
+  <rect x="314" y="128" width="248" height="122" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.5"/>
+  <rect x="314" y="128" width="248" height="24" rx="6" fill="#261d0d"/>
+  <text x="326" y="144" class="mono node-warn">LAUNDERING RELAY LAYER</text>
+  <text x="326" y="172" class="mono node-title">Innocent Unix Boxes</text>
+  <text x="326" y="191" class="mono node-sub">Universities, Labs &amp; Corps</text>
+  <text x="326" y="210" class="mono node-warn">e.g., HRTest (UK Server)</text>
+  <text x="326" y="234" class="mono node-sub">Cross-border legal dead end</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="562" y1="189" x2="622" y2="189" stroke="#00fff9" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <text x="592" y="175" text-anchor="middle" class="mono node-accent">ICMP</text>
+  <text x="592" y="206" text-anchor="middle" class="mono node-sub">Ping C2</text>
+
+  <!-- Node 3: Perimeter Firewall -->
+  <rect x="626" y="128" width="222" height="122" rx="6" fill="#101720" stroke="#00fff9" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <rect x="626" y="128" width="222" height="24" rx="6" fill="#0d252b"/>
+  <text x="638" y="144" class="mono node-accent">PERIMETER FIREWALL / IDS</text>
+  <text x="638" y="174" class="mono node-red">[X] Inbound TCP: BLOCKED</text>
+  <text x="638" y="196" class="mono node-green">[OK] ICMP Echo: ALLOWED</text>
+  <text x="638" y="218" class="mono node-sub">Inspects headers only;</text>
+  <text x="638" y="235" class="mono node-sub">ignores payload padding</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="848" y1="189" x2="908" y2="189" stroke="#00ff41" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <text x="878" y="175" text-anchor="middle" class="mono node-green">Passes</text>
+  <text x="878" y="206" text-anchor="middle" class="mono node-green">Clean</text>
+
+  <!-- Node 4: Target Defense Networks -->
+  <rect x="912" y="128" width="252" height="122" rx="6" fill="#11161f" stroke="#00ff41" stroke-width="1.5"/>
+  <rect x="912" y="128" width="252" height="24" rx="6" fill="#0d2616"/>
+  <text x="924" y="144" class="mono node-green">HIGH-VALUE TARGETS</text>
+  <text x="924" y="172" class="mono node-title">Pentagon / NASA / DoE</text>
+  <text x="924" y="191" class="mono node-sub">Initial Access: N-Day RCE</text>
+  <text x="924" y="210" class="mono node-green">CVE-1999-0067 (/cgi-bin/phf)</text>
+  <text x="924" y="234" class="mono node-sub">LOKI2 -&gt; Penquin (libpcap)</text>
+
+  <!-- Divider -->
+  <line x1="36" y1="286" x2="1164" y2="286" stroke="#1d2838" stroke-width="1"/>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL 2: LOKI2 ICMP PACKET ANATOMY                                     -->
+  <!-- ====================================================================== -->
+  <text x="36" y="318" class="mono section-tag">[02] LOKI2 COVERT ICMP ECHO PACKET ANATOMY</text>
+  <text x="1164" y="318" text-anchor="end" class="mono subtitle">NORMAL PING HEADER  +  WEAPONIZED PADDING PAYLOAD</text>
+
+  <!-- Packet Outer Container -->
+  <rect x="36" y="338" width="1128" height="132" rx="6" fill="#0d121a" stroke="#223044" stroke-width="1.2"/>
+
+  <!-- Segment 1: IPv4 Header -->
+  <rect x="52" y="356" width="228" height="96" rx="4" fill="#131c29" stroke="#3a5273" stroke-width="1.4"/>
+  <text x="166" y="382" text-anchor="middle" class="mono pkt-hdr">IPv4 HEADER (20B)</text>
+  <line x1="68" y1="393" x2="264" y2="393" stroke="#26364d"/>
+  <text x="166" y="413" text-anchor="middle" class="mono pkt-meta">Proto: 1 (ICMP)</text>
+  <text x="166" y="432" text-anchor="middle" class="mono pkt-meta">Src: HRTest -&gt; Dst: DoD Host</text>
+
+  <!-- Segment 2: ICMP Header -->
+  <rect x="292" y="356" width="280" height="96" rx="4" fill="#11222a" stroke="#00fff9" stroke-width="1.4"/>
+  <text x="432" y="382" text-anchor="middle" class="mono pkt-hdr" fill="#00fff9">ICMP HEADER (8B)</text>
+  <line x1="308" y1="393" x2="556" y2="393" stroke="#1b434d"/>
+  <text x="432" y="413" text-anchor="middle" class="mono node-accent">Type 8 (Echo Req) / Type 0 (Reply)</text>
+  <text x="432" y="432" text-anchor="middle" class="mono pkt-meta">Code: 0  |  Checksum  |  ID &amp; Seq</text>
+
+  <!-- Segment 3: Hijacked ICMP Payload -->
+  <rect x="584" y="356" width="564" height="96" rx="4" fill="url(#payloadGrad)" stroke="#ff2a55" stroke-width="2" filter="url(#glowCyan)"/>
+  <text x="866" y="381" text-anchor="middle" class="mono pkt-hdr" fill="#ff5c7c">HIJACKED ICMP DATA PADDING (VARIABLE BYTES)</text>
+  <line x1="604" y1="392" x2="1128" y2="392" stroke="#6b1d33"/>
+  <text x="866" y="414" text-anchor="middle" class="mono node-title">Encrypted LOKI2 Shell Command / Stolen Output</text>
+  <text x="866" y="435" text-anchor="middle" class="mono node-warn">Normal OS ping sends "abcdef..." filler — LOKI2 swaps it for C2 traffic</text>
+
+  <!-- Bottom Two Comparative Callout Cards -->
+  <!-- Left: What Firewall Sees -->
+  <rect x="36" y="494" width="546" height="128" rx="6" fill="#0f171d" stroke="#00ff41" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="56" y="520" class="mono node-green">// WHAT THE 1990s FIREWALL / IDS SEES</text>
+  <text x="56" y="544" class="mono callout">Standard diagnostic ping reachability check:</text>
+  <rect x="56" y="556" width="506" height="28" rx="3" fill="#090e12" stroke="#1b2b33"/>
+  <text x="68" y="574" class="mono node-accent">ICMP Echo Request (Type 8) -&gt; ICMP Echo Reply (Type 0)</text>
+  <text x="56" y="606" class="mono node-sub">No listening TCP/UDP socket bound — invisible to standard port scans.</text>
+
+  <!-- Right: What Actually Runs Underneath -->
+  <rect x="618" y="494" width="546" height="128" rx="6" fill="#170f14" stroke="#ff2a55" stroke-opacity="0.65" stroke-width="1.2"/>
+  <text x="638" y="520" class="mono node-red">// WHAT ACTUALLY EXECUTES UNDERNEATH</text>
+  <text x="638" y="544" class="mono callout">Interactive remote shell + native Unix LOTL harvesting:</text>
+  <rect x="638" y="556" width="506" height="28" rx="3" fill="#0d080b" stroke="#3b1824"/>
+  <text x="650" y="574" class="mono node-warn">Request payload = cmd  |  Reply payload = stdout / exfil</text>
+  <text x="638" y="606" class="mono node-sub">Direct 20-year code lineage -&gt; Linux Penquin Turla (RUAG breach, 2014–2016).</text>
+
+  <!-- Footer Strip -->
+  <text x="36" y="646" class="mono subtitle">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono subtitle">CH 01 // MOONLIGHT MAZE (1996–1999)</text>
+</svg>

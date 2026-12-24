@@ -106,6 +106,24 @@
       ],
       "pinned": false,
       "assetsDir": "php2shell-CVE-2026-109618-2026-10-24"
+    },
+    {
+      "id": "turla-apt-30-years-of-red-teaming-techniques",
+      "title": "30 Years of Turla APT: Top Red-Teaming Techniques-(1996-2026) | APT Lessons EP: 01",
+      "file": "30-years-of-TURLA-apt.md",
+      "date": "2026-12-15",
+      "author": "msdbg",
+      "excerpt": "A 30-year technical deep dive into FSB Center 16 (Turla) tradecraft — from 1996 to 2026",
+      "tags": [
+        "Turla",
+        "APT",
+        "Red Teaming",
+        "Threat Intelligence",
+        "Malware Analysis"
+      ],
+      "pinned": false,
+      "assetsDir": "turla-apt-red-teaming-2026-12-15",
+      "image": "thumb-turla-serpent.jpg"
     }
   ]
 }

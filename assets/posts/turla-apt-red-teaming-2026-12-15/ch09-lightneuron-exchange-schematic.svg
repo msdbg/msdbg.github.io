@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="LightNeuron Microsoft Exchange Transport Agent Steganographic Email-as-C2 Pipeline Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 09 // LIGHTNEURON — EXCHANGE TRANSPORT AGENT &amp; EMAIL-AS-C2</text>
+  <text x="36" y="62" class="mono sub">ERA: ~2014–2018 (EXPOSED MAY 2019)  |  ESET RESEARCH  |  MITRE S0395  |  ZERO OUTBOUND C2 BEACONS</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#ff2a55" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono r">EXCHANGE // PIPELINE</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Step 1: Operator SMTP -->
+  <rect x="36" y="114" width="236" height="172" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.5"/>
+  <rect x="36" y="114" width="236" height="26" rx="6" fill="#261c0c"/>
+  <text x="50" y="131" class="mono a">1. TURLA OPERATOR</text>
+  <text x="50" y="160" class="mono h">Benign SMTP Email</text>
+  <text x="50" y="182" class="mono p">Addressed to mailbox</text>
+  <text x="50" y="198" class="mono p">on target Exchange host</text>
+  <rect x="50" y="214" width="208" height="58" rx="4" fill="#18130a" stroke="#ffb000" stroke-opacity="0.5"/>
+  <text x="62" y="234" class="mono a">Attachment: JPG / PDF</text>
+  <text x="62" y="254" class="mono r">Stego AES cmd hidden inside</text>
+
+  <line x1="272" y1="200" x2="322" y2="200" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <!-- Step 2: Perimeter Mail Gateway -->
+  <rect x="326" y="114" width="212" height="172" rx="6" fill="#101820" stroke="#00ff41" stroke-width="1.5"/>
+  <rect x="326" y="114" width="212" height="26" rx="6" fill="#0d2616"/>
+  <text x="340" y="131" class="mono g">2. MAIL GATEWAY</text>
+  <text x="340" y="160" class="mono h">Spam / AV Filter</text>
+  <text x="340" y="184" class="mono g">[OK] Valid SMTP</text>
+  <text x="340" y="204" class="mono g">[OK] Clean JPG/PDF</text>
+  <text x="340" y="228" class="mono p">No suspicious URLs,</text>
+  <text x="340" y="246" class="mono p">no macros, no beacons</text>
+  <text x="340" y="266" class="mono c">Passes cleanly inward</text>
+
+  <line x1="538" y1="200" x2="588" y2="200" stroke="#00ff41" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+  <!-- Step 3: On-Premises Exchange Server (Core Box) -->
+  <rect x="592" y="98" width="572" height="328" rx="6" fill="#140d12" stroke="#ff2a55" stroke-width="1.8"/>
+  <rect x="592" y="98" width="572" height="28" rx="6" fill="#2d111a"/>
+  <text x="608" y="117" class="mono r">3. ON-PREMISES MICROSOFT EXCHANGE SERVER (EdgeTransport.exe)</text>
+
+  <!-- Registered Transport Agent -->
+  <rect x="614" y="142" width="528" height="176" rx="5" fill="#1d1118" stroke="#ff2a55"/>
+  <text x="630" y="166" class="mono r">LIGHTNEURON TRANSPORT AGENT (Microsoft.Exchange.Security.Interop.dll)</text>
+  <text x="630" y="190" class="mono c">[Step A] Intercepts every inbound/outbound email inside EdgeTransport.exe</text>
+  <text x="630" y="212" class="mono a">[Step B] Extracts &amp; decrypts AES stego command from JPG / PDF attachment</text>
+  <text x="630" y="234" class="mono h">[Step C] Executes command on Exchange server (exec binaries, edit rules)</text>
+  <text x="630" y="256" class="mono r">[Step D] SILENTLY DROPS trigger email before mailbox delivery</text>
+  <text x="630" y="280" class="mono g">[Step E] Exfil: embeds stolen mail/output into outgoing stego JPG/PDF</text>
+  <text x="630" y="302" class="mono p">Can also read, modify, block, or forge emails under any diplomat's identity</text>
+
+  <!-- Mailbox Never Receives Trigger -->
+  <line x1="878" y1="318" x2="878" y2="352" stroke="#ff2a55" stroke-width="2" stroke-dasharray="5,4"/>
+  <rect x="614" y="356" width="528" height="52" rx="5" fill="#0d141b" stroke="#30415c"/>
+  <text x="878" y="380" text-anchor="middle" class="mono p">TARGET DIPLOMAT'S INBOX  ---&gt;  <tspan fill="#ff5c7c" font-weight="700">[ TRIGGER EMAIL NEVER ARRIVES ]</tspan></text>
+  <text x="878" y="398" text-anchor="middle" class="mono c">Zero user suspicion  |  Normal corporate emails continue flowing uninterrupted</text>
+
+  <!-- Bottom Row: Why Defenders Missed It -->
+  <rect x="36" y="452" width="552" height="164" rx="6" fill="#10151f" stroke="#00fff9" stroke-opacity="0.5"/>
+  <text x="56" y="478" class="mono c">// WHY NETWORK MONITORING WAS COMPLETELY BLIND</text>
+  <text x="56" y="504" class="mono p">* Zero outbound HTTP/HTTPS C2 beacons from internal hosts</text>
+  <text x="56" y="526" class="mono p">* Zero newly registered C2 domains or raw C2 sockets</text>
+  <text x="56" y="548" class="mono p">* All command &amp; exfil traffic is legitimate SMTP mail flow</text>
+  <text x="56" y="574" class="mono a">* Exploited Sovereignty: Gov ministries keep Exchange on-prem</text>
+  <text x="56" y="594" class="mono p">  (Exchange Online / O365 blocks custom Transport Agents)</text>
+
+  <rect x="612" y="452" width="552" height="164" rx="6" fill="#10151f" stroke="#ffb000" stroke-opacity="0.5"/>
+  <text x="632" y="478" class="mono a">// REMEDIATION TRAP &amp; BLUE-TEAM HUNTING</text>
+  <text x="632" y="504" class="mono r">* Deleting the DLL off disk crashes EdgeTransport.exe &amp; halts mail!</text>
+  <text x="632" y="526" class="mono p">  Defenders must cleanly unregister the Transport Agent first.</text>
+  <text x="632" y="552" class="mono g">* Hunt: Run Get-TransportAgent &amp; verify Authenticode signatures</text>
+  <text x="632" y="574" class="mono g">  on all DLLs inside Exchange \bin\ &amp; monitor EdgeTransport children.</text>
+  <text x="632" y="596" class="mono c">* Evolved in 2026 into agentless CerealBox (no registered agent).</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 09 // LIGHTNEURON (2018)</text>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="2024 TinyTurla-NG Defender Exclusions, WordPress PHP C2 Relays, and Modified Chisel Stack Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb000"/>
+      <stop offset="50%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 15 // 2024 POLISH NGO STACK — DEFENDER BLINDING, TTNG &amp; WORDPRESS C2</text>
+  <text x="36" y="62" class="mono sub">ERA: LATE 2023–2024  |  CISCO TALOS &amp; CERT.NGO  |  POST-MEDUSA LEAN MODULAR ADAPTATION</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#ffb000" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono a">POST-MEDUSA // LEAN</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Left: Pre-Deployment Prep on Victim Host -->
+  <rect x="36" y="102" width="380" height="248" rx="6" fill="#170f14" stroke="#ff2a55" stroke-width="1.6"/>
+  <rect x="36" y="102" width="380" height="26" rx="6" fill="#2d111a"/>
+  <text x="52" y="119" class="mono r">1. PRE-DEPLOYMENT DEFENSE BLINDING</text>
+  <text x="52" y="150" class="mono h">Microsoft Defender Registry Exclusions</text>
+  <rect x="52" y="164" width="348" height="54" rx="4" fill="#0f070a" stroke="#591c2d"/>
+  <text x="64" y="185" class="mono r">HKLM\SOFTWARE\Microsoft\Windows Defender\</text>
+  <text x="64" y="205" class="mono a">Exclusions\Paths -&gt; C:\Windows\System32\</text>
+  <text x="52" y="244" class="mono p">Blinds AV before dropping service DLLs</text>
+  <text x="52" y="264" class="mono c">Simple .bat installer registers TTNG service</text>
+  <text x="52" y="284" class="mono p">Executes cleanly inside native svchost.exe</text>
+  <text x="52" y="328" class="mono g">Blue-Team Alert: Defender Event ID 5007</text>
+
+  <!-- Left Bottom: Dual Active Tracks on Host -->
+  <rect x="36" y="374" width="380" height="244" rx="6" fill="#11161f" stroke="#00fff9" stroke-width="1.6"/>
+  <rect x="36" y="374" width="380" height="26" rx="6" fill="#0d252b"/>
+  <text x="52" y="391" class="mono c">2. DUAL ON-HOST MODULAR IMPLANTS</text>
+
+  <rect x="52" y="414" width="348" height="88" rx="4" fill="#131c29" stroke="#00fff9" stroke-opacity="0.6"/>
+  <text x="64" y="436" class="mono c">TinyTurla-NG (Rewritten Service DLL)</text>
+  <text x="64" y="456" class="mono p">Event-synchronized worker threads</text>
+  <text x="64" y="474" class="mono a">Toggles cmd.exe / PowerShell + custom sleep</text>
+  <text x="64" y="492" class="mono p">Survives IR sweeps as "last-chance" backdoor</text>
+
+  <rect x="52" y="514" width="348" height="88" rx="4" fill="#18140d" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="64" y="536" class="mono a">TurlaPower-NG + Priv Impersonation</text>
+  <text x="64" y="556" class="mono p">Hunts password manager DBs &amp; key files</text>
+  <text x="64" y="574" class="mono p">Steals Chrome &amp; Microsoft Edge cred vaults</text>
+  <text x="64" y="592" class="mono g">Paired with customized Go Chisel binary</text>
+
+  <!-- Vertical flow arrow on left -->
+  <line x1="226" y1="350" x2="226" y2="370" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <!-- Top Right: Compromised WordPress PHP Relays -->
+  <rect x="488" y="102" width="676" height="248" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.6"/>
+  <rect x="488" y="102" width="676" height="26" rx="6" fill="#261c0c"/>
+  <text x="504" y="119" class="mono a">3. COMPROMISED 3RD-PARTY WORDPRESS SERVERS (PHP C2 RELAYS)</text>
+
+  <rect x="508" y="146" width="204" height="184" rx="5" fill="#17140d" stroke="#ffb000" stroke-opacity="0.55"/>
+  <text x="522" y="172" class="mono a">ROLE 1 // C2 RELAY</text>
+  <text x="522" y="198" class="mono h">Encrypted HTTPS</text>
+  <text x="522" y="220" class="mono p">Handles TTNG victim</text>
+  <text x="522" y="238" class="mono p">check-ins, tasking &amp;</text>
+  <text x="522" y="256" class="mono p">command output</text>
+  <text x="522" y="286" class="mono c">Blends into normal</text>
+  <text x="522" y="304" class="mono c">WordPress web traffic</text>
+
+  <rect x="728" y="146" width="204" height="184" rx="5" fill="#131c29" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="742" y="172" class="mono c">ROLE 2 // STAGER</text>
+  <text x="742" y="198" class="mono h">On-Demand Hosting</text>
+  <text x="742" y="220" class="mono p">Serves TurlaPower-NG</text>
+  <text x="742" y="238" class="mono p">PowerShell modules</text>
+  <text x="742" y="256" class="mono p">strictly on demand</text>
+  <text x="742" y="286" class="mono g">Avoids leaving scripts</text>
+  <text x="742" y="304" class="mono g">sitting on victim NTFS</text>
+
+  <rect x="948" y="146" width="196" height="184" rx="5" fill="#181016" stroke="#ff2a55" stroke-opacity="0.55"/>
+  <text x="962" y="172" class="mono r">ROLE 3 // OPS PANEL</text>
+  <text x="962" y="198" class="mono h">PHP Web Admin</text>
+  <text x="962" y="220" class="mono p">Lightweight PHP web</text>
+  <text x="962" y="238" class="mono p">shells manage relays</text>
+  <text x="962" y="256" class="mono p">&amp; downstream NGOs</text>
+  <text x="962" y="286" class="mono a">Disposable infra:</text>
+  <text x="962" y="304" class="mono a">zero FSB IP exposed</text>
+
+  <!-- Bottom Right: Separate Modified Chisel C2 Layer -->
+  <rect x="488" y="374" width="676" height="244" rx="6" fill="#10151f" stroke="#00ff41" stroke-width="1.6"/>
+  <rect x="488" y="374" width="676" height="26" rx="6" fill="#0d2616"/>
+  <text x="504" y="391" class="mono g">4. SEPARATE EGRESS LAYER — MODIFIED OPEN-SOURCE CHISEL TUNNEL</text>
+
+  <rect x="508" y="418" width="310" height="180" rx="5" fill="#0d1a14" stroke="#00ff41" stroke-opacity="0.6"/>
+  <text x="524" y="444" class="mono g">Customized Go Tunnel Binary</text>
+  <text x="524" y="468" class="mono p">* Repurposes trusted open-source</text>
+  <text x="524" y="486" class="mono p">  Chisel HTTP/TCP tunneling tool</text>
+  <text x="524" y="510" class="mono c">* Configured to beacon HOURLY</text>
+  <text x="524" y="534" class="mono a">* Used for deep internal pivoting</text>
+  <text x="524" y="552" class="mono a">  &amp; high-volume stealth exfiltration</text>
+  <text x="524" y="582" class="mono p">Independent of WordPress PHP C2</text>
+
+  <rect x="838" y="418" width="306" height="180" rx="5" fill="#131a24" stroke="#00fff9" stroke-opacity="0.6"/>
+  <text x="854" y="444" class="mono c">Custom TLS Certificate Layer</text>
+  <rect x="854" y="460" width="274" height="54" rx="4" fill="#090e14" stroke="#1f3447"/>
+  <text x="866" y="482" class="mono a">Cert Subjects / Issuers:</text>
+  <text x="866" y="502" class="mono c">blum[.]com  |  dropher[.]com</text>
+  <text x="854" y="542" class="mono p">Separating TTNG (WordPress) from</text>
+  <text x="854" y="560" class="mono p">Chisel (TLS C2) preserves Turla's</text>
+  <text x="854" y="578" class="mono g">dual-channel resilience doctrine.</text>
+
+  <!-- Horizontal Connectors -->
+  <line x1="416" y1="454" x2="484" y2="246" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <line x1="416" y1="556" x2="484" y2="510" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 15 // TINYTURLA-NG &amp; WORDPRESS RELAYS (2024)</text>
+</svg>

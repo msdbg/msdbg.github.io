@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="TinyTurla Minimalist Second-Chance Failover Backdoor Lifecycle Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#00ff41"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 12 // TINYTURLA — MINIMALIST "SECOND-CHANCE" FAILOVER LIFECYCLE</text>
+  <text x="36" y="62" class="mono sub">ERA: 2020–2021 (EXPOSED SEPT 2021)  |  CISCO TALOS  |  MITRE S0668  |  US, GERMANY &amp; AFGHANISTAN</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00ff41" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono g">MINIMAL // SURVIVOR</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- TOP TIMELINE: Eviction vs Survival -->
+  <text x="36" y="106" class="mono tag">[01] WHY RADICAL MINIMALISM SURVIVES INCIDENT RESPONSE</text>
+
+  <!-- Phase 1: Dual Foothold -->
+  <rect x="36" y="124" width="332" height="222" rx="6" fill="#11161f" stroke="#00fff9"/>
+  <rect x="36" y="124" width="332" height="26" rx="6" fill="#0d252b"/>
+  <text x="50" y="141" class="mono c">PHASE 1 // DUAL DEPLOYMENT</text>
+  <rect x="52" y="164" width="300" height="72" rx="4" fill="#1b0f14" stroke="#ff2a55"/>
+  <text x="64" y="185" class="mono r">Primary Implant (Kazuar/ComRAT)</text>
+  <text x="64" y="204" class="mono p">Heavy espionage, doc theft, recon</text>
+  <text x="64" y="222" class="mono p">High EDR/behavioral visibility</text>
+
+  <rect x="52" y="250" width="300" height="80" rx="4" fill="#0d1c16" stroke="#00ff41"/>
+  <text x="64" y="271" class="mono g">Fallback: TinyTurla (w64time.dll)</text>
+  <text x="64" y="290" class="mono p">Stripped ServiceMain DLL inside svchost</text>
+  <text x="64" y="308" class="mono c">Zero keylogging / cred-dumping bloat</text>
+
+  <line x1="368" y1="235" x2="424" y2="235" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <!-- Phase 2: IR Sweep -->
+  <rect x="428" y="124" width="344" height="222" rx="6" fill="#11161f" stroke="#ffb000"/>
+  <rect x="428" y="124" width="344" height="26" rx="6" fill="#261c0c"/>
+  <text x="442" y="141" class="mono a">PHASE 2 // BLUE-TEAM IR CLEANUP</text>
+  <rect x="444" y="164" width="312" height="72" rx="4" fill="#190e12" stroke="#ff2a55" stroke-dasharray="5,4"/>
+  <text x="456" y="185" class="mono r">[X] Primary Implant ERADICATED</text>
+  <text x="456" y="204" class="mono p">Scheduled tasks &amp; primary C2 wiped</text>
+  <text x="456" y="222" class="mono p">IR team declares "INCIDENT CLOSED"</text>
+
+  <rect x="444" y="250" width="312" height="80" rx="4" fill="#0d1c16" stroke="#00ff41"/>
+  <text x="456" y="271" class="mono g">[OK] w64time.dll IGNORED IN TRIAGE</text>
+  <text x="456" y="290" class="mono a">Looks like legitimate 64-bit W32Time!</text>
+  <text x="456" y="308" class="mono p">Quiet HTTPS polling trips zero EDR rules</text>
+
+  <line x1="772" y1="235" x2="828" y2="235" stroke="#00ff41" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+  <!-- Phase 3: Re-Entry -->
+  <rect x="832" y="124" width="332" height="222" rx="6" fill="#11161f" stroke="#00ff41"/>
+  <rect x="832" y="124" width="332" height="26" rx="6" fill="#0d2616"/>
+  <text x="846" y="141" class="mono g">PHASE 3 // SILENT RE-ENTRY</text>
+  <text x="846" y="174" class="mono h">Weeks or Months Later...</text>
+  <text x="846" y="198" class="mono c">Zero new phishing required</text>
+  <rect x="846" y="214" width="304" height="114" rx="4" fill="#0a1410" stroke="#1b4d2b"/>
+  <text x="858" y="238" class="mono g">Only 3 Bare Primitives Needed:</text>
+  <text x="858" y="260" class="mono p">1. Upload files to C2</text>
+  <text x="858" y="280" class="mono p">2. Download &amp; execute Stage-2</text>
+  <text x="858" y="300" class="mono p">3. Spawn arbitrary subprocesses</text>
+  <text x="858" y="320" class="mono a">-&gt; Rebuilds full espionage stack</text>
+
+  <line x1="36" y1="376" x2="1164" y2="376" stroke="#1d2838"/>
+
+  <!-- BOTTOM PANEL: Masquerade Comparison & Registry Config -->
+  <text x="36" y="406" class="mono tag">[02] HIGH-TRUST SERVICE MASQUERADING &amp; ZERO-FILE CONFIG</text>
+
+  <rect x="36" y="424" width="552" height="192" rx="6" fill="#10151f" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="56" y="452" class="mono c">// LEGITIMATE WINDOWS SERVICE vs. TINYTURLA</text>
+  <rect x="56" y="466" width="512" height="58" rx="4" fill="#0c1813" stroke="#00ff41" stroke-opacity="0.5"/>
+  <text x="70" y="489" class="mono g">LEGITIMATE:  W32Time  -&gt;  %SystemRoot%\System32\w32time.dll</text>
+  <text x="70" y="510" class="mono p">Signed by Microsoft  |  Native Windows Time Service</text>
+
+  <rect x="56" y="538" width="512" height="62" rx="4" fill="#1b0f14" stroke="#ff2a55"/>
+  <text x="70" y="561" class="mono r">TINYTURLA:   W32Time* -&gt;  %SystemRoot%\System32\w64time.dll</text>
+  <text x="70" y="582" class="mono a">Hosted inside svchost.exe  |  Unsigned DLL mimicking 64-bit name</text>
+
+  <rect x="612" y="424" width="552" height="192" rx="6" fill="#10151f" stroke="#ffb000" stroke-opacity="0.55"/>
+  <text x="632" y="452" class="mono a">// DISK-MINIMAL REGISTRY STORAGE &amp; HUNTING</text>
+  <text x="632" y="480" class="mono p">* Avoids separate .ini / .json config files on NTFS.</text>
+  <text x="632" y="502" class="mono p">* Stores C2 URLs &amp; sleep timers directly in Windows Registry.</text>
+  <text x="632" y="524" class="mono p">* Evolved directly into TinyTurla-NG (TTNG) in 2023–2024.</text>
+  <rect x="632" y="542" width="512" height="58" rx="4" fill="#0b1218" stroke="#1f3447"/>
+  <text x="646" y="564" class="mono g">Blue-Team Hunt: Audit Event ID 7045 + ServiceDll Registry keys</text>
+  <text x="646" y="584" class="mono c">and verify Authenticode signatures on all svchost-loaded DLLs.</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 12 // TINYTURLA (2021)</text>
+</svg>

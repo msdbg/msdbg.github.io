@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Operation Medusa FBI PERSEUS Counter-Protocol Self-Destruction of Snake Malware Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2a55"/>
+      <stop offset="50%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#00ff41"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 14 // OPERATION MEDUSA — HOW FBI "PERSEUS" KILLED SNAKE</text>
+  <text x="36" y="62" class="mono sub">MAY 9, 2023  |  DOJ / FBI / CISA / NSA / FIVE EYES (AA23-129A)  |  ENDED 20-YEAR ROOTKIT RUN</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">COUNTER-OFFENSE</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- TOP: Global P2P Mesh -->
+  <text x="36" y="106" class="mono tag">[01] WHY TRADITIONAL SINKHOLING FAILED — SNAKE'S 50-COUNTRY P2P MESH</text>
+
+  <rect x="36" y="122" width="272" height="114" rx="6" fill="#170f14" stroke="#ff2a55"/>
+  <text x="52" y="148" class="mono r">FSB CENTER 16 (RYAZAN)</text>
+  <text x="52" y="170" class="mono h">Turla Command Hub</text>
+  <text x="52" y="192" class="mono p">20-year crown jewel</text>
+  <text x="52" y="212" class="mono p">No single central C2 domain</text>
+
+  <line x1="308" y1="179" x2="386" y2="179" stroke="#ff2a55" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrRed)"/>
+
+  <rect x="390" y="122" width="412" height="114" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.6"/>
+  <text x="596" y="148" text-anchor="middle" class="mono a">DECENTRALIZED GLOBAL P2P RELAY MESH</text>
+  <text x="596" y="172" text-anchor="middle" class="mono h">Unwitting Victim Nodes Across 50+ Countries</text>
+  <text x="596" y="194" text-anchor="middle" class="mono p">North/South America, Europe, Africa, Asia &amp; Australia</text>
+  <text x="596" y="214" text-anchor="middle" class="mono c">Fragmented traffic protected by CAST-128, AES &amp; custom DH</text>
+
+  <line x1="802" y1="179" x2="880" y2="179" stroke="#ffb000" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrAmber)"/>
+
+  <rect x="884" y="122" width="280" height="114" rx="6" fill="#11161f" stroke="#00fff9"/>
+  <text x="900" y="148" class="mono c">INFECTED NATO / GOV HOST</text>
+  <text x="900" y="170" class="mono h">%WINDIR%\system32\Com\</text>
+  <text x="900" y="192" class="mono a">comadmin.dat (AES-packed)</text>
+  <text x="900" y="212" class="mono p">Holds DLL loader + kernel driver</text>
+
+  <!-- Fatal Crypto Flaw Arrow -->
+  <line x1="596" y1="236" x2="596" y2="288" stroke="#00fff9" stroke-width="2.4" marker-end="url(#arrCyan)"/>
+  <rect x="434" y="248" width="324" height="26" rx="13" fill="#0d252b" stroke="#00fff9"/>
+  <text x="596" y="265" text-anchor="middle" class="mono c">EXPLOITED FATAL CRYPTO TYPO BELOW</text>
+
+  <!-- BOTTOM LEFT: The Fatal 128-bit vs 128-byte Flaw -->
+  <rect x="36" y="292" width="548" height="324" rx="6" fill="#10151f" stroke="#ffb000" stroke-width="1.6"/>
+  <rect x="36" y="292" width="548" height="28" rx="6" fill="#261c0c"/>
+  <text x="52" y="311" class="mono a">[02] THE FATAL OPSEC BUG: 128-BIT vs. 128-BYTE DIFFIE-HELLMAN</text>
+
+  <rect x="54" y="338" width="512" height="72" rx="5" fill="#0c1813" stroke="#00ff41" stroke-opacity="0.6"/>
+  <text x="70" y="362" class="mono g">INTENDED BY DEVELOPER:  128-BYTE (1024-bit) DH Prime</text>
+  <text x="70" y="384" class="mono p">Computationally expensive to crack passively on the wire</text>
+
+  <rect x="54" y="424" width="512" height="82" rx="5" fill="#1e0f14" stroke="#ff2a55" stroke-width="1.6"/>
+  <text x="70" y="448" class="mono r">ACTUAL IMPLEMENTATION:  128-BIT (16-byte) DH Prime!</text>
+  <text x="70" y="470" class="mono a">Trivially factorable discrete log by Five Eyes intel agencies</text>
+  <text x="70" y="490" class="mono p">Allowed silent decryption &amp; mapping of Snake's mesh for years</text>
+
+  <rect x="54" y="522" width="512" height="78" rx="5" fill="#0c121a" stroke="#1f3447"/>
+  <text x="70" y="546" class="mono c">Red-Team &amp; DFIR Lesson:</text>
+  <text x="70" y="566" class="mono p">1. Never roll custom crypto (bits vs. bytes kills 20-yr implants).</text>
+  <text x="70" y="586" class="mono p">2. Memory forensics remains king for exposing encrypted rootkits.</text>
+
+  <!-- BOTTOM RIGHT: FBI PERSEUS Self-Destruct Sequence -->
+  <rect x="616" y="292" width="548" height="324" rx="6" fill="#0e1820" stroke="#00fff9" stroke-width="1.8"/>
+  <rect x="616" y="292" width="548" height="28" rx="6" fill="#0d252b"/>
+  <text x="632" y="311" class="mono c">[03] COURT-AUTHORIZED FBI COUNTER-TOOL: PERSEUS</text>
+
+  <rect x="634" y="338" width="512" height="74" rx="5" fill="#121e29" stroke="#00fff9" stroke-opacity="0.6"/>
+  <text x="650" y="362" class="mono c">STEP 1 // SPEAK SNAKE'S OWN PROTOCOL</text>
+  <text x="650" y="384" class="mono p">PERSEUS initiates authenticated P2P sessions directly with</text>
+  <text x="650" y="400" class="mono p">infected Snake victim nodes using reversed protocol specs.</text>
+
+  <rect x="634" y="426" width="512" height="74" rx="5" fill="#1b1116" stroke="#ff2a55"/>
+  <text x="650" y="450" class="mono r">STEP 2 // TRIGGER NATIVE OVERWRITE ROUTINES</text>
+  <text x="650" y="472" class="mono a">Issues crafted commands telling Snake to overwrite its own</text>
+  <text x="650" y="488" class="mono a">vital on-disk components (including comadmin.dat).</text>
+
+  <rect x="634" y="514" width="512" height="86" rx="5" fill="#0d1c15" stroke="#00ff41"/>
+  <text x="650" y="538" class="mono g">STEP 3 // SURGICAL SELF-DESTRUCTION COMPLETE</text>
+  <text x="650" y="560" class="mono p">* Snake permanently disables itself across victim hosts.</text>
+  <text x="650" y="580" class="mono p">* Zero legitimate user files modified; OS never crashes.</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 14 // OPERATION MEDUSA (2023)</text>
+</svg>

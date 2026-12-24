@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="2022 Ukraine Cyber Front Andromeda Botnet Hijack, Capibar Exchange DSC MOF, and Kazuar v2 Dual Pipelines Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 13 // 2022 UKRAINE FRONT — ZOMBIE BOTNET HIJACK, CAPIBAR &amp; KAZUAR v2</text>
+  <text x="36" y="62" class="mono sub">ERA: 2022–2023  |  MANDIANT (UNC4210), CERT-UA (UAC-0024/0003) &amp; UNIT 42</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.45"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">WARTIME // DUAL-TRACK</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- PIPELINE A: Andromeda Resurrection -->
+  <text x="36" y="108" class="mono tag">[PIPELINE A] ZOMBIE BOTNET RESURRECTION — EXPIRED ANDROMEDA / GAMARUE DOMAINS</text>
+
+  <rect x="36" y="124" width="246" height="128" rx="6" fill="#11161f" stroke="#ffb000"/>
+  <text x="50" y="148" class="mono a">1. Legacy 2010s USB Worm</text>
+  <text x="50" y="170" class="mono h">Dormant Andromeda</text>
+  <text x="50" y="190" class="mono p">Old USBs &amp; unpatched PCs</text>
+  <text x="50" y="208" class="mono p">still beacon to dead C2s</text>
+  <text x="50" y="232" class="mono c">Zero new phishing needed</text>
+
+  <line x1="282" y1="188" x2="328" y2="188" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="332" y="124" width="268" height="128" rx="6" fill="#171015" stroke="#ff2a55"/>
+  <text x="346" y="148" class="mono r">2. Turla Re-Registers 3+ C2s</text>
+  <text x="346" y="170" class="mono h">UNC4210 Domain Sink</text>
+  <text x="346" y="190" class="mono p">Catches live zombie beacons</text>
+  <text x="346" y="208" class="mono a">Filters strictly for strategic</text>
+  <text x="346" y="226" class="mono a">Ukrainian victim networks</text>
+
+  <line x1="600" y1="188" x2="646" y2="188" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="650" y="124" width="236" height="128" rx="6" fill="#11161f" stroke="#00fff9"/>
+  <text x="664" y="148" class="mono c">3. Recon Triage</text>
+  <text x="664" y="170" class="mono h">KopiLuwak (JS)</text>
+  <text x="664" y="192" class="mono p">Profiles host, domain,</text>
+  <text x="664" y="210" class="mono p">user &amp; security tools</text>
+  <text x="664" y="232" class="mono g">Confirms target value</text>
+
+  <line x1="886" y1="188" x2="932" y2="188" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <rect x="936" y="124" width="228" height="128" rx="6" fill="#11161f" stroke="#00ff41"/>
+  <text x="950" y="148" class="mono g">4. .NET Beachhead</text>
+  <text x="950" y="170" class="mono h">QuietCanary</text>
+  <text x="950" y="190" class="mono p">(aka CorpCloak)</text>
+  <text x="950" y="210" class="mono p">Stealthy .NET backdoor</text>
+  <text x="950" y="232" class="mono c">State-grade espionage</text>
+
+  <line x1="36" y1="278" x2="1164" y2="278" stroke="#1d2838"/>
+
+  <!-- PIPELINE B: Defense Sector Espionage (Capibar -> Kazuar v2) -->
+  <text x="36" y="308" class="mono tag">[PIPELINE B] UKRAINIAN DEFENSE SECTOR — CAPIBAR (EXCHANGE DSC/MOF) -&gt; 40-MODULE KAZUAR v2</text>
+
+  <!-- Stage 1: Initial Access -->
+  <rect x="36" y="328" width="212" height="288" rx="6" fill="#11161f" stroke="#ffb000"/>
+  <rect x="36" y="328" width="212" height="26" rx="6" fill="#261c0c"/>
+  <text x="48" y="345" class="mono a">1. DELIVERY</text>
+  <text x="48" y="378" class="mono h">Phishing / Shares</text>
+  <text x="48" y="402" class="mono c">Macro Excel (.xlsm)</text>
+  <text x="48" y="422" class="mono p">or weaponized files</text>
+  <text x="48" y="438" class="mono p">on shared drives</text>
+  <rect x="48" y="462" width="188" height="136" rx="4" fill="#17130c" stroke="#4d3715"/>
+  <text x="58" y="486" class="mono a">Stealth Persistence:</text>
+  <text x="58" y="508" class="mono p">* Firefox-named tasks</text>
+  <text x="58" y="528" class="mono p">* XSLT execution</text>
+  <text x="58" y="548" class="mono p">* COM hijacking</text>
+  <text x="58" y="578" class="mono g">Tracks: DeliveryCheck</text>
+
+  <line x1="248" y1="472" x2="284" y2="472" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <!-- Stage 2: Capibar -->
+  <rect x="288" y="328" width="348" height="288" rx="6" fill="#150f14" stroke="#ff2a55" stroke-width="1.6"/>
+  <rect x="288" y="328" width="348" height="26" rx="6" fill="#2d111a"/>
+  <text x="302" y="345" class="mono r">2. CAPIBAR — EXCHANGE C2 &amp; RCLONE</text>
+
+  <rect x="304" y="368" width="316" height="114" rx="4" fill="#1e1118" stroke="#ff2a55"/>
+  <text x="316" y="390" class="mono r">PowerShell DSC / MOF Exchange Abuse</text>
+  <text x="316" y="410" class="mono p">Deploys MOF onto victim Exchange server</text>
+  <text x="316" y="428" class="mono p">MOF runs embedded PowerShell -&gt; loads</text>
+  <text x="316" y="446" class="mono c">.NET payload in memory = local C2 relay</text>
+  <text x="316" y="468" class="mono a">No external C2 needed for internal hops</text>
+
+  <rect x="304" y="498" width="316" height="100" rx="4" fill="#101720" stroke="#00fff9" stroke-opacity="0.6"/>
+  <text x="316" y="520" class="mono c">Signal Desktop &amp; Living-off-rclone</text>
+  <text x="316" y="540" class="mono p">Targets Signal messages, browser creds &amp;</text>
+  <text x="316" y="558" class="mono p">wartime docs; exfils via legitimate open-</text>
+  <text x="316" y="576" class="mono g">source rclone cloud sync binary</text>
+
+  <line x1="636" y1="472" x2="672" y2="472" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <!-- Stage 3: Kazuar v2 -->
+  <rect x="676" y="328" width="488" height="288" rx="6" fill="#10151f" stroke="#00fff9" stroke-width="1.6"/>
+  <rect x="676" y="328" width="488" height="26" rx="6" fill="#0d252b"/>
+  <text x="692" y="345" class="mono c">3. KAZUAR v2 — 40+ MODULE .NET ESPIONAGE SUITE</text>
+
+  <rect x="692" y="368" width="222" height="106" rx="4" fill="#131c29" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="704" y="390" class="mono c">steal</text>
+  <text x="704" y="410" class="mono p">Signal DBs, Outlook,</text>
+  <text x="704" y="426" class="mono p">Chrome/Edge cookies,</text>
+  <text x="704" y="442" class="mono p">OpenVPN, FileZilla,</text>
+  <text x="704" y="458" class="mono p">WinSCP &amp; Git repos</text>
+
+  <rect x="926" y="368" width="222" height="106" rx="4" fill="#131c29" stroke="#ffb000" stroke-opacity="0.55"/>
+  <text x="938" y="390" class="mono a">unattend</text>
+  <text x="938" y="410" class="mono p">KeePass vaults &amp; cloud</text>
+  <text x="938" y="426" class="mono p">credentials/configs:</text>
+  <text x="938" y="444" class="mono a">AWS, Azure, GCP</text>
+  <text x="938" y="460" class="mono a">&amp; IBM Bluemix</text>
+
+  <rect x="692" y="490" width="222" height="108" rx="4" fill="#131c29" stroke="#00ff41" stroke-opacity="0.55"/>
+  <text x="704" y="512" class="mono g">chakra</text>
+  <text x="704" y="532" class="mono p">Executes dynamic JS</text>
+  <text x="704" y="548" class="mono p">directly inside implant</text>
+  <text x="704" y="564" class="mono p">via Microsoft's</text>
+  <text x="704" y="580" class="mono g">ChakraCore engine</text>
+
+  <rect x="926" y="490" width="222" height="108" rx="4" fill="#131c29" stroke="#ff2a55" stroke-opacity="0.55"/>
+  <text x="938" y="512" class="mono r">forensic &amp; eventlog</text>
+  <text x="938" y="532" class="mono p">Pulls Event Logs, Prefetch,</text>
+  <text x="938" y="548" class="mono p">ActivitiesCache, MUIcache</text>
+  <text x="938" y="564" class="mono p">&amp; UserAssist to map</text>
+  <text x="938" y="580" class="mono r">victim IR &amp; EDR tools</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 13 // UKRAINE CYBER FRONT (2022)</text>
+</svg>

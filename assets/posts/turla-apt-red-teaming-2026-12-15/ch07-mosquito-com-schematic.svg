@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Mosquito COM Hijacking Registry Precedence and Kazuar v1 .NET API Backdoor Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 07 // KAZUAR v1 &amp; MOSQUITO — COM HIJACKING &amp; .NET API ARCHITECTURE</text>
+  <text x="36" y="62" class="mono sub">ERA: 2015–2017  |  MITRE S0265 (KAZUAR) &amp; S0256 (MOSQUITO)  |  UNIT 42 &amp; ESET</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.45"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">.NET // COM HIJACK</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Left Half: Mosquito COM Hijacking & AitM Staging -->
+  <rect x="36" y="98" width="552" height="522" rx="6" fill="#10151e" stroke="#ff2a55" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="36" y="98" width="552" height="28" rx="6" fill="#291119"/>
+  <text x="52" y="117" class="mono r">[A] MOSQUITO — AitM TROJANIZATION &amp; COM HIJACKING</text>
+
+  <rect x="56" y="142" width="512" height="90" rx="5" fill="#151b26" stroke="#ffb000"/>
+  <text x="72" y="164" class="mono a">1. In-Transit Flash Trojanization &amp; WriteFile Evasion</text>
+  <text x="72" y="184" class="mono p">Intercepts HTTP get.adobe.com -&gt; runs genuine Flash installer</text>
+  <text x="72" y="202" class="mono c">Maps file + copies via memmove() (skips WriteFile hooks)</text>
+  <text x="72" y="220" class="mono p">Masquerades as .tlb (loader), .pdb (CommanderDLL), .tnl (logs)</text>
+
+  <line x1="312" y1="232" x2="312" y2="262" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="56" y="266" width="512" height="236" rx="5" fill="#140e13" stroke="#ff2a55"/>
+  <text x="72" y="290" class="mono r">2. Registry Precedence Abuse (No Admin, No Run Keys)</text>
+  <text x="72" y="312" class="mono h">explorer.exe resolves HKCR\CLSID\{D9144DCD-E998-...}</text>
+
+  <rect x="72" y="328" width="480" height="74" rx="4" fill="#240f17" stroke="#ff2a55"/>
+  <text x="86" y="350" class="mono r">CHECK 1 (WINS): HKCU\Software\Classes\CLSID\{...}\InprocServer32</text>
+  <text x="86" y="370" class="mono a">-&gt; Hijacked by Mosquito (user-writable hive!)</text>
+  <text x="86" y="388" class="mono c">-&gt; Loads %APPDATA%\...\loader.tlb inside explorer.exe</text>
+
+  <rect x="72" y="416" width="480" height="70" rx="4" fill="#0d141c" stroke="#2c3e55" stroke-dasharray="5,3"/>
+  <text x="86" y="438" class="mono p">CHECK 2 (NEVER REACHED): HKLM\Software\Classes\CLSID\{...}</text>
+  <text x="86" y="458" class="mono p">-&gt; Legitimate default: EhStorShell.dll / ntshrui.dll</text>
+  <text x="86" y="476" class="mono p">Also targeted {08244EE6-92F0-47F2-9FC9-929BAA2E7235}</text>
+
+  <rect x="56" y="518" width="512" height="84" rx="5" fill="#0e1a21" stroke="#00ff41" stroke-opacity="0.6"/>
+  <text x="72" y="542" class="mono g">3. Early Cloud-Blended C2 (Google Apps Script)</text>
+  <text x="72" y="562" class="mono c">JScript backdoors beacon -&gt; https://script.google.com</text>
+  <text x="72" y="582" class="mono p">Blends natively into allowlisted Google HTTPS enterprise traffic</text>
+
+  <!-- Right Half: Kazuar v1 .NET Framework -->
+  <rect x="612" y="98" width="552" height="522" rx="6" fill="#10151e" stroke="#00fff9" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="612" y="98" width="552" height="28" rx="6" fill="#0d252b"/>
+  <text x="628" y="117" class="mono c">[B] KAZUAR v1 — MULTIPLATFORM .NET API BACKDOOR</text>
+
+  <rect x="632" y="142" width="512" height="106" rx="5" fill="#131c29" stroke="#00fff9"/>
+  <text x="648" y="165" class="mono c">1. Embedded Web-Server API (System.Net.HttpListener)</text>
+  <text x="648" y="186" class="mono p">Beyond passive polling: "remote" cmd binds a local HTTP API</text>
+  <text x="648" y="205" class="mono p">Lets operators or peer implants query the host programmatically</text>
+  <text x="648" y="226" class="mono g">Mono-compatible .NET -&gt; runs on Windows, Linux &amp; macOS</text>
+
+  <line x1="888" y1="248" x2="888" y2="278" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <rect x="632" y="282" width="512" height="136" rx="5" fill="#151b26" stroke="#ffb000"/>
+  <text x="648" y="305" class="mono a">2. Dynamic Runtime .NET Assembly Plugins</text>
+  <rect x="648" y="320" width="146" height="44" rx="4" fill="#1c1811" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="721" y="346" text-anchor="middle" class="mono h">plugin</text>
+  <rect x="815" y="320" width="146" height="44" rx="4" fill="#1c1811" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="888" y="346" text-anchor="middle" class="mono h">plugout</text>
+  <rect x="982" y="320" width="146" height="44" rx="4" fill="#1c1811" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="1055" y="346" text-anchor="middle" class="mono h">pluglist</text>
+  <text x="648" y="388" class="mono p">Loads keyloggers, cred harvesters &amp; screen capture on demand</text>
+  <text x="648" y="405" class="mono p">Keeps core binary lean; wrapped in ConfuserEx obfuscation</text>
+
+  <line x1="888" y1="418" x2="888" y2="448" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="632" y="452" width="512" height="150" rx="5" fill="#131c29" stroke="#3a5273"/>
+  <text x="648" y="476" class="mono c">3. Authenticated Cookie C2 Blending</text>
+  <rect x="648" y="490" width="480" height="40" rx="4" fill="#090e14" stroke="#1e3145"/>
+  <text x="660" y="514" class="mono g">Cookie: AuthToken=&lt;Base64(Victim_GUID)&gt;</text>
+  <text x="648" y="554" class="mono p">Mimics standard enterprise web-app session cookies over HTTPS.</text>
+  <text x="648" y="574" class="mono a">10-Year Lineage: Kazuar v1 (2016) -&gt; v2 (2022) -&gt; v3 P2P (2026).</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 07 // KAZUAR v1 &amp; MOSQUITO (2016)</text>
+</svg>

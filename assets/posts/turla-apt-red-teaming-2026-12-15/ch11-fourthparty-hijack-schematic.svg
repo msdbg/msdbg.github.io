@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Turla Fourth-Party Collection Hijacking APT34 OilRig and Storm-0156 Infrastructure Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2a55"/>
+      <stop offset="50%" stop-color="#ffb000"/>
+      <stop offset="100%" stop-color="#00ff41"/>
+    </linearGradient>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 11 // FOURTH-PARTY COLLECTION — HIJACKING RIVAL APTs</text>
+  <text x="36" y="62" class="mono sub">2019: NCSC/NSA (APT34 / OILRIG)  |  2024: MICROSOFT "FREQUENT FREELOADER" (STORM-0156)</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#ff2a55" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono r">FALSE-FLAG // HIJACK</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Top Center: Turla Puppetmaster -->
+  <rect x="376" y="96" width="448" height="106" rx="6" fill="#190e13" stroke="#ff2a55" stroke-width="2"/>
+  <rect x="376" y="96" width="448" height="26" rx="6" fill="#2d111a"/>
+  <text x="600" y="114" text-anchor="middle" class="mono r">TURLA / SECRET BLIZZARD (FSB CENTER 16)</text>
+  <text x="600" y="144" text-anchor="middle" class="mono h">Fourth-Party Collection &amp; Zero-Phish Takeover</text>
+  <text x="600" y="166" text-anchor="middle" class="mono p">Breaches rival nation-state ops -&gt; steals keys, victims &amp; tooling</text>
+  <text x="600" y="186" text-anchor="middle" class="mono a">Rival APT remains unaware while absorbing all DFIR attribution blame</text>
+
+  <!-- Two Hijack Arrows Down -->
+  <line x1="460" y1="202" x2="310" y2="256" stroke="#ff2a55" stroke-width="2.2" marker-end="url(#arrRed)"/>
+  <line x1="740" y1="202" x2="890" y2="256" stroke="#ff2a55" stroke-width="2.2" marker-end="url(#arrRed)"/>
+
+  <!-- LEFT CASE: 2019 OilRig -->
+  <rect x="36" y="260" width="548" height="278" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.6"/>
+  <rect x="36" y="260" width="548" height="26" rx="6" fill="#261c0c"/>
+  <text x="52" y="277" class="mono a">CASE 1 (2019) // IRAN'S APT34 / OILRIG (HELIX KITTEN)</text>
+
+  <rect x="54" y="302" width="512" height="72" rx="5" fill="#18140d" stroke="#4d3715"/>
+  <text x="68" y="324" class="mono h">1. Scans 35+ Countries for Iranian ASPX Web Shells</text>
+  <text x="68" y="344" class="mono p">Uses Snake-compromised hosts to scan IIS/Exchange servers</text>
+  <text x="68" y="362" class="mono a">Issues encrypted HTTP Cookie commands using stolen OilRig keys</text>
+
+  <rect x="54" y="388" width="512" height="66" rx="5" fill="#151b26" stroke="#2c3e55"/>
+  <text x="68" y="410" class="mono c">2. Repurposes OilRig's Own Implants: Neuron &amp; Nautilus</text>
+  <text x="68" y="430" class="mono p">Tested on Turla's Snake boxes, then deployed against Middle East</text>
+  <text x="68" y="446" class="mono p">government, military, energy &amp; telecom victims</text>
+
+  <rect x="54" y="468" width="512" height="54" rx="5" fill="#1c1015" stroke="#ff2a55" stroke-opacity="0.6"/>
+  <text x="68" y="490" class="mono r">3. Attribution Cover:</text>
+  <text x="68" y="510" class="mono p">Victim DFIR sees Neuron/ASPX shells -&gt; attributes breach to Iran</text>
+
+  <!-- RIGHT CASE: 2024 Storm-0156 -->
+  <rect x="616" y="260" width="548" height="278" rx="6" fill="#11161f" stroke="#00ff41" stroke-width="1.6"/>
+  <rect x="616" y="260" width="548" height="26" rx="6" fill="#0d2616"/>
+  <text x="632" y="277" class="mono g">CASE 2 (2024) // PAKISTAN-BASED STORM-0156</text>
+
+  <rect x="634" y="302" width="512" height="72" rx="5" fill="#0d1a13" stroke="#1b4d2b"/>
+  <text x="648" y="324" class="mono h">1. Quietly Breaches Storm-0156 Crimson RAT C2 Servers</text>
+  <text x="648" y="344" class="mono p">Gains full visibility into Storm-0156's stolen South Asian intel</text>
+  <text x="648" y="362" class="mono g">Cherry-picks high-value Afghan Gov &amp; Indian Defense victims</text>
+
+  <rect x="634" y="388" width="512" height="66" rx="5" fill="#151b26" stroke="#2c3e55"/>
+  <text x="648" y="410" class="mono c">2. Pushes Turla Payloads Through Rival's Access</text>
+  <text x="648" y="430" class="mono a">Drops TwoDash, Statuezy, MiniPocket &amp; Wainscot directly</text>
+  <text x="648" y="446" class="mono p">Repeated exact freeloader playbook against Ukraine (Part II)</text>
+
+  <rect x="634" y="468" width="512" height="54" rx="5" fill="#1c1015" stroke="#ff2a55" stroke-opacity="0.6"/>
+  <text x="648" y="490" class="mono r">3. Attribution Cover:</text>
+  <text x="648" y="510" class="mono p">Initial breach traces to Crimson RAT -&gt; blames Pakistan, not Moscow</text>
+
+  <!-- Bottom Blue-Team Takeaway -->
+  <rect x="36" y="558" width="1128" height="62" rx="6" fill="#10151f" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="56" y="583" class="mono c">// DEFENDER WARNING: NEVER STOP HUNTING AFTER FINDING ACTOR #1</text>
+  <text x="56" y="605" class="mono p">An OilRig web shell or Crimson RAT infection may be an active Turla pivot. Always hunt for secondary implants even after evicting the initial actor.</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 11 // HIJACKING RIVAL APTs (2019 &amp; 2024)</text>
+</svg>

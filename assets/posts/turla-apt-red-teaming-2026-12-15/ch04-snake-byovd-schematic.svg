@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Snake x64 BYOVD Driver Signature Enforcement Bypass via VBoxDrv.sys and g_CiEnabled Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="50%" stop-color="#ffb000"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .tag { font-size: 12px; font-weight: 700; fill: #00fff9; letter-spacing: 1.2px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 04 // SNAKE x64 — BYOVD KERNEL DSE BYPASS (VBoxDrv.sys -&gt; g_CiEnabled)</text>
+  <text x="36" y="62" class="mono sub">ERA: 2009–2010+  |  TARGET: 64-BIT WINDOWS VISTA / 7  |  CVE-2008-3431  |  PIONEERED MODERN BYOVD</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#ff2a55" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono r">BYOVD // DSE BYPASS</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Problem Banner -->
+  <rect x="36" y="96" width="1128" height="72" rx="6" fill="#1b0f14" stroke="#ff2a55" stroke-opacity="0.6"/>
+  <text x="56" y="122" class="mono r">[OBSTACLE] 64-BIT WINDOWS KERNEL HARDENING</text>
+  <text x="56" y="146" class="mono p">Driver Signature Enforcement (DSE) rejects unsigned drivers (STATUS_INVALID_IMAGE_HASH)  |  PatchGuard (KPP) triggers 0x109 BSOD on persistent kernel hooks.</text>
+
+  <!-- 5-Step Horizontal Exploit Chain -->
+  <text x="36" y="200" class="mono tag">[BYOVD EXECUTION CHAIN — LOADING UNSIGNED SNAKE x64 WITHOUT REBOOT]</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="220" width="206" height="218" rx="6" fill="#11161f" stroke="#00fff9" stroke-width="1.5"/>
+  <rect x="36" y="220" width="206" height="26" rx="6" fill="#0d252b"/>
+  <text x="48" y="237" class="mono c">STEP 1 // RESOLVE</text>
+  <text x="48" y="268" class="mono h">Locate g_CiEnabled</text>
+  <text x="48" y="290" class="mono p">Unexported global</text>
+  <text x="48" y="306" class="mono p">flag inside ci.dll</text>
+  <rect x="48" y="324" width="182" height="52" rx="4" fill="#0a0f16" stroke="#1f3447"/>
+  <text x="58" y="344" class="mono c">ntoskrnl -&gt; CiInitialize</text>
+  <text x="58" y="363" class="mono a">Heuristic opcode scan</text>
+  <text x="48" y="402" class="mono p">Avoids hardcoded</text>
+  <text x="48" y="418" class="mono p">build-specific BSODs</text>
+
+  <line x1="242" y1="329" x2="264" y2="329" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <!-- Step 2 -->
+  <rect x="268" y="220" width="206" height="218" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.5"/>
+  <rect x="268" y="220" width="206" height="26" rx="6" fill="#261c0c"/>
+  <text x="280" y="237" class="mono a">STEP 2 // DROP SIGNED</text>
+  <text x="280" y="268" class="mono h">Load VBoxDrv.sys</text>
+  <text x="280" y="290" class="mono p">Sun/Oracle VirtualBox</text>
+  <text x="280" y="306" class="mono p">v1.6.2 support driver</text>
+  <rect x="280" y="324" width="182" height="52" rx="4" fill="#17120a" stroke="#4d3715"/>
+  <text x="290" y="344" class="mono g">[OK] Valid CA Sig</text>
+  <text x="290" y="363" class="mono r">Bug: CVE-2008-3431</text>
+  <text x="280" y="402" class="mono p">Windows DSE willingly</text>
+  <text x="280" y="418" class="mono p">loads it into Ring 0</text>
+
+  <line x1="474" y1="329" x2="496" y2="329" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <!-- Step 3 -->
+  <rect x="500" y="220" width="206" height="218" rx="6" fill="#170f14" stroke="#ff2a55" stroke-width="1.8"/>
+  <rect x="500" y="220" width="206" height="26" rx="6" fill="#2d111a"/>
+  <text x="512" y="237" class="mono r">STEP 3 // ZERO DSE</text>
+  <text x="512" y="268" class="mono h">DeviceIoControl()</text>
+  <text x="512" y="290" class="mono p">Exploits IOCTL write</text>
+  <text x="512" y="306" class="mono p">in VBoxDrvNtDeviceCtrl</text>
+  <rect x="512" y="324" width="182" height="52" rx="4" fill="#0f070a" stroke="#66192d"/>
+  <text x="522" y="344" class="mono r">ci.dll!g_CiEnabled</text>
+  <text x="522" y="363" class="mono a">0x01  ===&gt;  0x00</text>
+  <text x="512" y="402" class="mono p">Code Integrity blinded</text>
+  <text x="512" y="418" class="mono p">in memory live</text>
+
+  <line x1="706" y1="329" x2="728" y2="329" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <!-- Step 4 -->
+  <rect x="732" y="220" width="206" height="218" rx="6" fill="#11161f" stroke="#00ff41" stroke-width="1.5"/>
+  <rect x="732" y="220" width="206" height="26" rx="6" fill="#0d2616"/>
+  <text x="744" y="237" class="mono g">STEP 4 // LOAD ROOTKIT</text>
+  <text x="744" y="268" class="mono h">Unsigned Snake x64</text>
+  <text x="744" y="290" class="mono p">Drops &amp; starts Turla</text>
+  <text x="744" y="306" class="mono p">64-bit kernel driver</text>
+  <rect x="744" y="324" width="182" height="52" rx="4" fill="#09150d" stroke="#1b4d2b"/>
+  <text x="754" y="344" class="mono g">Signature check skipped</text>
+  <text x="754" y="363" class="mono c">Ring-0 control achieved</text>
+  <text x="744" y="402" class="mono p">No test-signing watermark</text>
+  <text x="744" y="418" class="mono p">No system reboot needed</text>
+
+  <line x1="938" y1="329" x2="960" y2="329" stroke="#00ff41" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+  <!-- Step 5 -->
+  <rect x="964" y="220" width="200" height="218" rx="6" fill="#11161f" stroke="#00fff9" stroke-width="1.5"/>
+  <rect x="964" y="220" width="200" height="26" rx="6" fill="#0d252b"/>
+  <text x="976" y="237" class="mono c">STEP 5 // CLEANUP</text>
+  <text x="976" y="268" class="mono h">Restore &amp; Wipe</text>
+  <text x="976" y="290" class="mono p">Restores g_CiEnabled</text>
+  <text x="976" y="306" class="mono p">before PatchGuard fires</text>
+  <rect x="976" y="324" width="176" height="52" rx="4" fill="#0a0f16" stroke="#1f3447"/>
+  <text x="986" y="344" class="mono g">g_CiEnabled -&gt; 0x01</text>
+  <text x="986" y="363" class="mono a">Deletes VBoxDrv.sys</text>
+  <text x="976" y="402" class="mono p">Leaves zero loader</text>
+  <text x="976" y="418" class="mono p">evidence on disk</text>
+
+  <!-- Bottom PatchGuard & Legacy Impact Panel -->
+  <rect x="36" y="468" width="552" height="148" rx="6" fill="#10151f" stroke="#ffb000" stroke-opacity="0.5"/>
+  <text x="56" y="494" class="mono a">// PATCHGUARD (KPP) RACE WINDOW</text>
+  <text x="56" y="518" class="mono p">PatchGuard checks ci.dll, SSDT &amp; IDT on randomized timers.</text>
+  <text x="56" y="538" class="mono p">Flipping g_CiEnabled to 0 only for the milliseconds needed to</text>
+  <text x="56" y="558" class="mono p">load Snake x64 — then restoring 1 — beats KPP without tripping</text>
+  <text x="56" y="578" class="mono r">bugcheck 0x109 (CRITICAL_STRUCTURE_CORRUPTION).</text>
+  <text x="56" y="600" class="mono c">Deeper KPP research also hooked RtlCaptureContext below KeBugCheckEx.</text>
+
+  <rect x="612" y="468" width="552" height="148" rx="6" fill="#10151f" stroke="#00fff9" stroke-opacity="0.5"/>
+  <text x="632" y="494" class="mono c">// 15-YEAR INDUSTRY IMPACT</text>
+  <text x="632" y="518" class="mono p">Directly inspired public offensive research tools like DSEFix</text>
+  <text x="632" y="538" class="mono p">and birthed the modern BYOVD playbook still used by APTs &amp;</text>
+  <text x="632" y="558" class="mono p">ransomware groups to blind modern EDRs in 2026.</text>
+  <text x="632" y="582" class="mono g">Blue-Team Counter: Microsoft Vulnerable Driver Blocklist + HVCI</text>
+  <text x="632" y="600" class="mono p">(Hypervisor-Protected Code Integrity) + Sysmon Event ID 6.</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 04 // SNAKE x64 &amp; BYOVD (2009–2010)</text>
+</svg>

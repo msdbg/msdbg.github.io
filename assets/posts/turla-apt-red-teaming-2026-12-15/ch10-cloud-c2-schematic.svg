@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="2020 Living off the Cloud ComRAT v4 and Turla Crutch Dual Cloud C2 Egress Schematic">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff41"/>
+      <stop offset="50%" stop-color="#00fff9"/>
+      <stop offset="100%" stop-color="#ffb000"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00ff41"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 10 // LIVING OFF THE CLOUD — COMRAT v4 &amp; TURLA CRUTCH</text>
+  <text x="36" y="62" class="mono sub">ERA: 2015–2020 (EXPOSED 2020)  |  ESET RESEARCH  |  MITRE S0126 &amp; S0538  |  5 YEARS INSIDE EU MFA</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00ff41" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono g">SAAS // EGRESS BLEND</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- Left: Compromised Diplomatic Workstation (2 Tracks) -->
+  <rect x="36" y="102" width="446" height="218" rx="6" fill="#11161f" stroke="#00fff9" stroke-width="1.6"/>
+  <rect x="36" y="102" width="446" height="26" rx="6" fill="#0d252b"/>
+  <text x="52" y="119" class="mono c">TRACK A // COMRAT v4 (DESCENDANT OF AGENT.BTZ)</text>
+  <text x="52" y="148" class="mono h">Encrypted FAT16 Virtual File System (VFS)</text>
+  <text x="52" y="168" class="mono p">Stores configs, logs &amp; staged files off standard NTFS</text>
+  <rect x="52" y="182" width="414" height="58" rx="4" fill="#0a1017" stroke="#1f3447"/>
+  <text x="64" y="203" class="mono c">Gmail Web UI C2 (No SMTP / IMAP required)</text>
+  <text x="64" y="223" class="mono p">Reads drafts/emails &amp; sends stolen docs as attachments</text>
+  <text x="52" y="264" class="mono a">Targets: Eastern European MFAs &amp; Caucasus Parliament</text>
+  <text x="52" y="284" class="mono p">Auxiliary bulk-exfil modules upload to OneDrive &amp; 4shared</text>
+  <text x="52" y="304" class="mono g">All traffic = standard HTTPS (TCP/443)</text>
+
+  <rect x="36" y="346" width="446" height="224" rx="6" fill="#11161f" stroke="#ffb000" stroke-width="1.6"/>
+  <rect x="36" y="346" width="446" height="26" rx="6" fill="#261c0c"/>
+  <text x="52" y="363" class="mono a">TRACK B // TURLA CRUTCH (2015–2020 EU MFA)</text>
+  <text x="52" y="392" class="mono h">Application DLL Hijacking Persistence</text>
+  <text x="52" y="412" class="mono a">Hijacks: Chrome, Firefox, OneDrive, legacy Outlook</text>
+  <rect x="52" y="426" width="414" height="62" rx="4" fill="#18130a" stroke="#4d3715"/>
+  <text x="64" y="447" class="mono g">Bring-Your-Own-Wget (Crutch v4 -&gt; msget.exe)</text>
+  <text x="64" y="467" class="mono p">Packs docs with real WinRAR; uploads via renamed Wget</text>
+  <text x="52" y="512" class="mono c">Uses official Dropbox HTTP API with hardcoded token</text>
+  <text x="52" y="532" class="mono p">Auto-monitors local &amp; removable drives for new docs</text>
+  <text x="52" y="552" class="mono a">Failover: Hardcoded GitHub repositories if Dropbox cut</text>
+
+  <!-- Center: Enterprise Proxy / Firewall -->
+  <rect x="536" y="102" width="150" height="468" rx="6" fill="#0f171c" stroke="#00ff41" stroke-width="1.6" stroke-dasharray="7,4"/>
+  <text x="611" y="142" text-anchor="middle" class="mono g">ENTERPRISE</text>
+  <text x="611" y="160" text-anchor="middle" class="mono g">TLS PROXY /</text>
+  <text x="611" y="178" text-anchor="middle" class="mono g">FIREWALL</text>
+  <line x1="556" y1="196" x2="666" y2="196" stroke="#1c3b2a"/>
+  <text x="611" y="230" text-anchor="middle" class="mono r">[X] Bad IPs</text>
+  <text x="611" y="250" text-anchor="middle" class="mono r">[X] New DNS</text>
+  <line x1="556" y1="274" x2="666" y2="274" stroke="#1c3b2a"/>
+  <text x="611" y="308" text-anchor="middle" class="mono g">[ALLOW]</text>
+  <text x="611" y="330" text-anchor="middle" class="mono c">Google</text>
+  <text x="611" y="352" text-anchor="middle" class="mono c">Microsoft</text>
+  <text x="611" y="374" text-anchor="middle" class="mono a">Dropbox</text>
+  <text x="611" y="396" text-anchor="middle" class="mono a">GitHub</text>
+  <line x1="556" y1="422" x2="666" y2="422" stroke="#1c3b2a"/>
+  <text x="611" y="454" text-anchor="middle" class="mono p">Cannot block</text>
+  <text x="611" y="472" text-anchor="middle" class="mono p">without</text>
+  <text x="611" y="490" text-anchor="middle" class="mono p">breaking</text>
+  <text x="611" y="508" text-anchor="middle" class="mono p">diplomatic</text>
+  <text x="611" y="526" text-anchor="middle" class="mono p">workflows</text>
+
+  <!-- Right: Legitimate Cloud Platforms -->
+  <rect x="742" y="102" width="422" height="100" rx="6" fill="#111a24" stroke="#00fff9"/>
+  <text x="760" y="130" class="mono c">mail.google.com  (Gmail Web UI)</text>
+  <text x="760" y="152" class="mono p">Attacker-owned Gmail accounts hold encrypted</text>
+  <text x="760" y="170" class="mono p">tasking drafts &amp; receive diplomatic attachments</text>
+  <text x="760" y="190" class="mono g">Zero domain-reputation alerts</text>
+
+  <rect x="742" y="220" width="422" height="100" rx="6" fill="#111a24" stroke="#00fff9" stroke-opacity="0.7"/>
+  <text x="760" y="248" class="mono c">OneDrive  &amp;  4shared</text>
+  <text x="760" y="270" class="mono p">High-volume diplomatic document siphoning</text>
+  <text x="760" y="288" class="mono p">Blends into normal cloud file sync traffic</text>
+  <text x="760" y="308" class="mono g">Valid Microsoft TLS certificates</text>
+
+  <rect x="742" y="346" width="422" height="102" rx="6" fill="#18140d" stroke="#ffb000"/>
+  <text x="760" y="374" class="mono a">api.dropboxapi.com  (Official API)</text>
+  <text x="760" y="396" class="mono p">Receives WinRAR archives pushed by msget.exe</text>
+  <text x="760" y="414" class="mono p">and serves encrypted operator tasking files</text>
+  <text x="760" y="434" class="mono g">Operated undetected for ~5 years (2015–2020)</text>
+
+  <rect x="742" y="468" width="422" height="102" rx="6" fill="#18140d" stroke="#ffb000" stroke-opacity="0.7"/>
+  <text x="760" y="496" class="mono a">github.com  (Fallback C2)</text>
+  <text x="760" y="518" class="mono p">Resilient backup channel if defenders revoke</text>
+  <text x="760" y="536" class="mono p">or block corporate access to Dropbox APIs</text>
+  <text x="760" y="556" class="mono c">Static domain blocklists officially obsolete</text>
+
+  <!-- Connecting Arrows -->
+  <line x1="482" y1="152" x2="532" y2="152" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <line x1="482" y1="270" x2="532" y2="270" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <line x1="482" y1="397" x2="532" y2="397" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <line x1="482" y1="519" x2="532" y2="519" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <line x1="686" y1="152" x2="738" y2="152" stroke="#00ff41" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <line x1="686" y1="270" x2="738" y2="270" stroke="#00ff41" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <line x1="686" y1="397" x2="738" y2="397" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <line x1="686" y1="519" x2="738" y2="519" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="36" y="588" width="1128" height="36" rx="4" fill="#11161f" stroke="#1f3045"/>
+  <text x="600" y="611" text-anchor="middle" class="mono c">BLUE-TEAM LESSON: Hunt non-browser processes &amp; renamed binaries (msget.exe) talking to SaaS APIs, plus DLL side-loads in Chrome/Firefox/OneDrive.</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 10 // LIVING OFF THE CLOUD (2020)</text>
+</svg>

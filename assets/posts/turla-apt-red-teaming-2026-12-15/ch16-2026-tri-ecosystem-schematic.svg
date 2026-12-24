@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="2026 Turla Tri-Ecosystem Architecture: Kazuar v3 P2P, STOCKSTAY WM_COPYDATA, and Zero-C2 Cereal Exchange Toolset">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16202e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00fff9"/>
+      <stop offset="50%" stop-color="#ffb000"/>
+      <stop offset="100%" stop-color="#ff2a55"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00fff9"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ffb000"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff2a55"/>
+    </marker>
+  </defs>
+  <style>
+    .mono { font-family: 'Share Tech Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #e8eef7; letter-spacing: 1.4px; }
+    .sub { font-size: 12px; fill: #7c8da6; letter-spacing: 0.9px; }
+    .h { font-size: 13px; font-weight: 700; fill: #e8eef7; }
+    .p { font-size: 11px; fill: #8fa1ba; }
+    .c { font-size: 11px; fill: #00fff9; }
+    .r { font-size: 11px; fill: #ff5c7c; }
+    .a { font-size: 11px; fill: #ffb000; }
+    .g { font-size: 11px; fill: #00ff41; }
+  </style>
+
+  <rect width="1200" height="660" rx="8" fill="#0a0d12"/>
+  <rect width="1200" height="660" rx="8" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="8" fill="none" stroke="#1e2a3a" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+  <text x="36" y="42" class="mono title">FIG 16 // 2026 TURLA ARSENAL — THREE PARALLEL .NET ESPIONAGE ECOSYSTEMS</text>
+  <text x="36" y="62" class="mono sub">ERA: 2025–2026  |  ESET &amp; GOOGLE THREAT INTELLIGENCE GROUP  |  KAZUAR v3, STOCKSTAY &amp; "CEREAL"</text>
+  <rect x="978" y="24" width="186" height="28" rx="3" fill="#121822" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="1071" y="42" text-anchor="middle" class="mono c">2026 // TRI-ECOSYSTEM</text>
+  <line x1="36" y1="78" x2="1164" y2="78" stroke="#1d2838"/>
+
+  <!-- COLUMN 1: Kazuar v3 -->
+  <rect x="36" y="98" width="356" height="522" rx="6" fill="#0f151e" stroke="#00fff9" stroke-width="1.6"/>
+  <rect x="36" y="98" width="356" height="28" rx="6" fill="#0d252b"/>
+  <text x="52" y="117" class="mono c">[1] KAZUAR v3 — P2P .NET BOTNET</text>
+
+  <rect x="54" y="142" width="320" height="86" rx="5" fill="#131c29" stroke="#00ff41" stroke-opacity="0.6"/>
+  <text x="68" y="164" class="mono g">Inter-FSB Collab: Gamaredon (UAC-0010)</text>
+  <text x="68" y="184" class="mono p">PteroGraphin / PteroOdd side-load Kazuar</text>
+  <text x="68" y="202" class="mono c">via vncutil64.exe / LaunchGFExperience.exe</text>
+  <text x="68" y="218" class="mono p">+ acts as external crash watchdog</text>
+
+  <line x1="214" y1="228" x2="214" y2="254" stroke="#00fff9" stroke-width="2" marker-end="url(#arrCyan)"/>
+
+  <rect x="54" y="258" width="320" height="196" rx="5" fill="#111924" stroke="#00fff9"/>
+  <text x="68" y="280" class="mono c">3-Role Microservice P2P Architecture</text>
+  <rect x="68" y="292" width="292" height="44" rx="4" fill="#0a1017" stroke="#1f3447"/>
+  <text x="80" y="311" class="mono h">KERNEL</text>
+  <text x="150" y="311" class="mono p">Local orchestration &amp; profiling</text>
+  <text x="80" y="328" class="mono c">Codebase +35% larger than Kazuar v2</text>
+
+  <rect x="68" y="344" width="292" height="44" rx="4" fill="#0a1017" stroke="#1f3447"/>
+  <text x="80" y="363" class="mono h">WORKER</text>
+  <text x="150" y="363" class="mono p">Executes tasks &amp; stages intel</text>
+  <text x="80" y="380" class="mono a">Peer RPC via Protobuf3 (Transport.proto)</text>
+
+  <rect x="68" y="396" width="292" height="46" rx="4" fill="#0a1017" stroke="#1f3447"/>
+  <text x="80" y="415" class="mono h">BRIDGE</text>
+  <text x="150" y="415" class="mono p">Isolated external C2 egress</text>
+  <text x="80" y="432" class="mono g">WebSockets, EWS / MAPI &amp; HTTPS</text>
+
+  <rect x="54" y="470" width="320" height="132" rx="5" fill="#171015" stroke="#ff2a55" stroke-opacity="0.6"/>
+  <text x="68" y="494" class="mono r">Modern Endpoint Evasion</text>
+  <text x="68" y="518" class="mono p">* Patchless AMSI &amp; ETW bypasses</text>
+  <text x="68" y="538" class="mono p">* Heavy control-flow obfuscation</text>
+  <text x="68" y="558" class="mono c">* COM IShellWindows RPC proxying</text>
+  <text x="68" y="578" class="mono p">  (makes explorer.exe own file ops)</text>
+
+  <!-- COLUMN 2: STOCKSTAY -->
+  <rect x="422" y="98" width="356" height="522" rx="6" fill="#12141b" stroke="#ffb000" stroke-width="1.6"/>
+  <rect x="422" y="98" width="356" height="28" rx="6" fill="#261c0c"/>
+  <text x="438" y="117" class="mono a">[2] STOCKSTAY — SPLIT-PROCESS .NET</text>
+
+  <rect x="440" y="142" width="320" height="86" rx="5" fill="#18140d" stroke="#ffb000" stroke-opacity="0.6"/>
+  <text x="454" y="164" class="mono a">Delivery &amp; Lures (Google TIG, 2026)</text>
+  <text x="454" y="184" class="mono p">Fake "UAV Reports" -&gt; .rdp / MSI lures</text>
+  <text x="454" y="202" class="mono r">WinRAR path-traversal: CVE-2025-8088</text>
+  <text x="454" y="218" class="mono p">Ukraine defense &amp; EU Foreign Ministries</text>
+
+  <line x1="600" y1="228" x2="600" y2="254" stroke="#ffb000" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <rect x="440" y="258" width="320" height="214" rx="5" fill="#16130e" stroke="#ffb000"/>
+  <text x="454" y="280" class="mono a">4 Split Windows Forms via WM_COPYDATA</text>
+
+  <rect x="454" y="294" width="292" height="36" rx="4" fill="#0e0c09" stroke="#4d3715"/>
+  <text x="466" y="316" class="mono c">MARKETMAKER  <tspan fill="#8fa1ba">-&gt; Downloader / Launcher</tspan></text>
+
+  <rect x="454" y="338" width="292" height="36" rx="4" fill="#0e0c09" stroke="#4d3715"/>
+  <text x="466" y="360" class="mono a">STOCKMARKET  <tspan fill="#8fa1ba">-&gt; Schedule Orchestrator</tspan></text>
+
+  <rect x="454" y="382" width="292" height="36" rx="4" fill="#0e0c09" stroke="#4d3715"/>
+  <text x="466" y="404" class="mono r">STOCKTRADER  <tspan fill="#8fa1ba">-&gt; Recon, Exec &amp; Exfil</tspan></text>
+
+  <rect x="454" y="426" width="292" height="36" rx="4" fill="#0e0c09" stroke="#4d3715"/>
+  <text x="466" y="448" class="mono g">STOCKBROKER  <tspan fill="#8fa1ba">-&gt; WebSocket C2 Proxy</tspan></text>
+
+  <rect x="440" y="486" width="320" height="116" rx="5" fill="#101720" stroke="#00fff9" stroke-opacity="0.55"/>
+  <text x="454" y="510" class="mono c">OPSEC Guardrails &amp; Dev-Cloud C2</text>
+  <text x="454" y="534" class="mono p">* Environmental keying (sandbox inert)</text>
+  <text x="454" y="554" class="mono p">* Operates ONLY in local business hours</text>
+  <text x="454" y="574" class="mono g">* C2 masked behind Render &amp; GitHub</text>
+  <text x="454" y="592" class="mono p">  (websocket-sharp.dll proxy-aware)</text>
+
+  <!-- COLUMN 3: Cereal Toolset -->
+  <rect x="808" y="98" width="356" height="522" rx="6" fill="#160f13" stroke="#ff2a55" stroke-width="1.6"/>
+  <rect x="808" y="98" width="356" height="28" rx="6" fill="#2d111a"/>
+  <text x="824" y="117" class="mono r">[3] "CEREAL" — ZERO-C2 EXCHANGE HUB</text>
+
+  <rect x="826" y="142" width="320" height="86" rx="5" fill="#1d1117" stroke="#ff2a55" stroke-opacity="0.7"/>
+  <text x="840" y="164" class="mono r">ESET Nov 2026 ("Exchange for Breakfast")</text>
+  <text x="840" y="184" class="mono p">Targets: Gov Exchange servers in</text>
+  <text x="840" y="202" class="mono a">Kazakhstan &amp; Romania (NATO/EU mail)</text>
+  <text x="840" y="218" class="mono g">ZERO outbound C2 beacons generated</text>
+
+  <line x1="986" y1="228" x2="986" y2="254" stroke="#ff2a55" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="826" y="258" width="320" height="156" rx="5" fill="#1a0f15" stroke="#ff2a55"/>
+  <text x="840" y="282" class="mono r">CerealNeuron (In-Memory .NET Exec)</text>
+  <text x="840" y="306" class="mono p">Passively listens on victim Exchange</text>
+  <text x="840" y="324" class="mono p">for encrypted operator HTTP requests.</text>
+  <text x="840" y="348" class="mono c">Commands arrive as serialized compiled</text>
+  <text x="840" y="366" class="mono c">.NET assemblies -&gt; execute in RAM only.</text>
+  <text x="840" y="394" class="mono a">Unauthorized probes get benign error page</text>
+
+  <rect x="826" y="430" width="320" height="172" rx="5" fill="#131922" stroke="#00fff9"/>
+  <text x="840" y="454" class="mono c">CerealBox (Agentless Mail Interception)</text>
+  <text x="840" y="478" class="mono p">Perfected successor to 2018 LightNeuron:</text>
+  <text x="840" y="502" class="mono g">* Does NOT register a new Transport Agent</text>
+  <text x="840" y="520" class="mono p">  (evades Get-TransportAgent audits!)</text>
+  <text x="840" y="544" class="mono a">* Hooks inside existing mail pipeline</text>
+  <text x="840" y="568" class="mono p">* Selectively harvests NATO/EU emails</text>
+  <text x="840" y="588" class="mono p">  while normal mail flows uninterrupted</text>
+
+  <text x="36" y="646" class="mono sub">blog.offensive32.com  //  TURLA 30-YEAR TRADECRAFT SERIES</text>
+  <text x="1164" y="646" text-anchor="end" class="mono sub">CH 16 // 2026 MODERN ARSENAL (KAZUAR v3, STOCKSTAY, CEREAL)</text>
+</svg>
